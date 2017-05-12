@@ -1,19 +1,19 @@
-- [Introduction](소개)
+- [소개](소개)
 - **[FAQ](FAQ)**
     - [Transitioning from Vim](https://neovim.io/doc/user/nvim.html#nvim-from-vim) (`:help nvim-from-vim`)
-- [Progress/Roadmap](Progress)
-- [Related projects](Related-projects)
+- [진행 / 로드맵](진행)
+- [연관된 프로젝트들](Related-projects)
 
-## Users
+## 사용자
 
-- **[Install](Installing-Neovim)**
+- **[설치](Installing-Neovim)**
 - [Following HEAD](Following-HEAD)
 - [Documentation](http://neovim.io/doc/)
 
-## Developers
+## 개발자
 
-- **[Build](Building-Neovim)**
-- **[Contribute](https://github.com/neovim/neovim/blob/master/CONTRIBUTING.md)**
+- **[빌드](Building-Neovim)**
+- **[기여](https://github.com/neovim/neovim/blob/master/CONTRIBUTING.md)**
     - [Unit testing](Unit-tests)
     - [Refactoring guidelines](https://github.com/neovim/neovim/wiki/Refactoring)
     - [Merging patches from upstream Vim](Merging-patches-from-upstream-Vim)
@@ -29,7 +29,7 @@
     - [C refactorings and code-smells](C-refactorings-and-code-smells-catalog)
     - [Integer type semantics](Integer-types-refactoring-guidelines)
 
-### Ideas
+### 아이디어
 
 - [Refactor Vim into a library](Refactor-vim-into-a-library)
 - [Architectural musing and ideas (text buffer data structure, ...)](Architectural-musing-and-ideas)
