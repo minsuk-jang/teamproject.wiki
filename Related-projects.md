@@ -1,7 +1,7 @@
-If you are working on a Neovim-related project, include (alphabetically) it below!
-
+If you are working on a Neovim-related project, include (알파벳 순서로) it below!
+Neovim에 연관된 프로젝트로 작업을 하고 싶으면 아래 있는 것들을 포함하세요(알파벳 순서로)
 - Note: Some of these projects are _experimental_ (i.e., unstable).
-
+주의: 프로젝트 중 일부는 오류가 있습니다. (i.e., unstable).
 ### GUI
 
 | Platform         | Project                                                                 |
@@ -56,6 +56,7 @@ If you are working on a Neovim-related project, include (alphabetically) it belo
 ### Plugins
 
 The following plugins take advantage of specific Neovim features, e.g. `jobstart()`, `:terminal` or its remote plugin mechanism.
+다음 플러그인들은 Neovim의 기능을 이용합니다,  e.g. `jobstart()`, `:terminal` or its remote plugin mechanism
 
 - [acid.nvim](https://github.com/clojure-vim/acid.nvim): Async nrepl client for clojure development
 - [alchemist.vim](https://github.com/slashmili/alchemist.vim): Elixir Integration
@@ -115,7 +116,7 @@ The following plugins take advantage of specific Neovim features, e.g. `jobstart
 ### Non-plugin software
 
 This is software either targeted at Neovim or with support for it.
-
+이 소프트웨어는 Neovim을 대상으로 하거나 지원합니다.
 - [neovim-remote](https://github.com/mhinz/neovim-remote)
 - [nfasd](https://github.com/haifengkao/nfasd)
 - [nvimdev](https://github.com/tweekmonster/nvimdev.nvim): Help to neovim development
@@ -126,7 +127,7 @@ This is software either targeted at Neovim or with support for it.
 ### Colorschemes
 
 Colorschemes that make use of Neovim-specific features, e.g. highlight groups or terminal emulator colors.
-
+Neovim 특정 기능을 사용하는 색상 e.g 그룹 or 터미널 에뮬레이터의 색상을 강조
 - [flatcolor](https://github.com/MaxSt/FlatColor)
 - [janah](https://github.com/mhinz/vim-janah)
 - [NeoSolarized](https://github.com/iCyMind/NeoSolarized)
