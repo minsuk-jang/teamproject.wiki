@@ -1,6 +1,6 @@
 
 ![1](https://cloud.githubusercontent.com/assets/26684848/26033226/bc4a80c4-38e2-11e7-8e1a-03bb606fa8ab.png)
-
+마우스 우 클릭하여 터미널을 엽니다.
 ![2](https://cloud.githubusercontent.com/assets/26684848/26033248/3234d35c-38e3-11e7-8212-d82bc2b2eff6.png)
 
 ![3](https://cloud.githubusercontent.com/assets/26684848/26033249/35077bb6-38e3-11e7-8ddc-2f37ad4da595.png)
