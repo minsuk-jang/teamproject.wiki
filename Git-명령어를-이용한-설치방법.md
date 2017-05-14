@@ -1,4 +1,4 @@
 설치 방법
 
 
-![](teamproject/src/1.png)
+![설치과정 1](teamproject/src/1.png)
