@@ -1,18 +1,24 @@
 
-![1](https://cloud.githubusercontent.com/assets/26684848/26033226/bc4a80c4-38e2-11e7-8e1a-03bb606fa8ab.png)
-   
-![2](https://cloud.githubusercontent.com/assets/26684848/26033248/3234d35c-38e3-11e7-8212-d82bc2b2eff6.png)
+![1](https://cloud.githubusercontent.com/assets/26684848/26053011/36be4d62-39a2-11e7-8d2e-83277683b20c.png)
+
+![2](https://cloud.githubusercontent.com/assets/26684848/26053005/33667946-39a2-11e7-85c2-9f2d1f83029e.png)
 `Sudo apt-get install Libtool libtool-bin autoconf automake cmake g++ pkg-config unzip`
-![3](https://cloud.githubusercontent.com/assets/26684848/26033249/35077bb6-38e3-11e7-8ddc-2f37ad4da595.png)
+
+![3](https://cloud.githubusercontent.com/assets/26684848/26053001/3020b0d0-39a2-11e7-9d35-4b3e33f200e6.png)
                     `sudo apt install git`
-![4](https://cloud.githubusercontent.com/assets/26684848/26033250/36fc5270-38e3-11e7-9eef-65b4eec8a21f.png)
+
+![4](https://cloud.githubusercontent.com/assets/26684848/26052998/2e5bd05e-39a2-11e7-9b6b-10c5145bf5fc.png)
 `git clone http://github.com/jms8732/teamproject.git`
-![5](https://cloud.githubusercontent.com/assets/26684848/26033251/38992ab8-38e3-11e7-84cc-bcae2279d18b.png)
+
+![5](https://cloud.githubusercontent.com/assets/26684848/26052990/2b366dc6-39a2-11e7-8a96-040ef8ad4ea5.png)
 `cd명령어를 입력하여 해당 디렉토리로 넘어갑니다.` 
-![6](https://cloud.githubusercontent.com/assets/26684848/26033252/3a2278ee-38e3-11e7-89af-e5b31eb1cdcc.png)
+
+![6](https://cloud.githubusercontent.com/assets/26684848/26052986/29402192-39a2-11e7-807c-d1e8932526fd.png)
 `sudo apt install cmake vim`
-![7](https://cloud.githubusercontent.com/assets/26684848/26033253/3b60305c-38e3-11e7-94c7-a7e2311f26d3.png)
+
+![7](https://cloud.githubusercontent.com/assets/26684848/26052972/1cc07d90-39a2-11e7-9b3b-27f9b111a17a.png)
 `make`
-![8](https://cloud.githubusercontent.com/assets/26684848/26033255/3ea1ec1a-38e3-11e7-9657-0e438c6ccc51.png)
+
+![8](https://cloud.githubusercontent.com/assets/26684848/26052971/1b1dcf24-39a2-11e7-89b2-dffe7ed0f513.png)
 `sudo make install`
 
