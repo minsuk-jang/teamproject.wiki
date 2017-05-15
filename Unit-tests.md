@@ -1,22 +1,24 @@
-Tests are broadly divided into *unit tests* ([test/unit](https://github.com/neovim/neovim/tree/master/test/unit) directory) and *functional tests* ([test/functional](https://github.com/neovim/neovim/tree/master/test/functional) directory). Use any of the existing tests as a template to start writing new tests.
+테스트는 크게 *unit 테스트* ([test/unit](https://github.com/neovim/neovim/tree/master/test/unit) directory) 와 *functional 테스트* ([test/functional](https://github.com/neovim/neovim/tree/master/test/functional) directory)로 나뉩니다. 기존 테스트 중 하나를 템플릿으로 사용하여 새 테스트를 작성합니다.
 
-- _Unit_ testing is achieved by compiling the tests as a shared library which is loaded and called by LuaJit [FFI](http://luajit.org/ext_ffi.html).
-- _Functional_ tests are driven by RPC, so they do not require LuaJit (as opposed to Lua).
+- _Unit_ 테스트는 LuaJit [FFI] (http://luajit.org/ext_ffi.html)에 의해 로드되고 호출되는 공유 라이브러리로 테스트를 컴파일하여 수행됩니다.
+- _Functional_테스트는 RPC에 의해 주도되므로 LuaJit (Lua와 반대)을 필요로하지 않습니다.
 
-You can learn the [key concepts of Lua in 15 minutes](http://learnxinyminutes.com/docs/lua/).
+Lua의 주요개념을[key concepts of Lua in 15 minutes](http://learnxinyminutes.com/docs/lua/)에서 배울 수 있습니다.
 
 ## Running Tests
 
-See [Building Neovim](https://github.com/neovim/neovim/wiki/Building-Neovim#running-tests).
+[Building Neovim](https://github.com/neovim/neovim/wiki/Building-Neovim#running-tests)을 참조하시오.
 
 ## Guidelines for writing tests
 
-- Consider [BDD](http://en.wikipedia.org/wiki/Behavior-driven_development) guidelines for organization and readability of tests. Describe what you're testing (and the environment if applicable) and create specs that assert its behavior.
-- For testing static functions or functions that have side effects visible only in module-global variables, create accessors for the modified variables. For example, say you are testing a function in misc1.c that modifies a static variable, create a file `test/c-helpers/misc1.c` and add a function that retrieves the value after the function call. Files under `test/c-helpers` will only be compiled when building the test shared library.
-- Luajit needs to know about type and constant declarations used in function prototypes. The [helpers.lua](https://github.com/neovim/neovim/blob/master/test/unit/helpers.lua) file automatically parses `types.h`, so types used in the tested functions must be moved to it to avoid having to rewrite the declarations in the test files (even though this is how it's currently done currently in the misc1/fs modules, but contributors are encouraged to refactor the declarations).
-    - Macro constants must be rewritten as enums so they can be "visible" to the tests automatically.
-- Busted supports various "output providers". The **[gtest](https://github.com/Olivine-Labs/busted/pull/394) output provider** shows verbose details that can be useful to diagnose hung tests. Either modify the Makefile or compile with `make CMAKE_EXTRA_FLAGS=-DBUSTED_OUTPUT_TYPE=gtest` to enable it.
-- **Use busted's `pending()` feature** to skip tests ([example](https://github.com/neovim/neovim/commit/5c1dc0fbe7388528875aff9d7b5055ad718014de#diff-bf80b24c724b0004e8418102f68b0679R18)). Do not silently skip the test with `if-else`. If a functional test depends on some external factor (e.g. the existence of `md5sum` on `$PATH`), *and* you can't mock or fake the dependency, then skip the test via `pending()` if the external factor is missing. This ensures that the *total* test-count (success + fail + error + pending) is the same in all environments.
+- 테스트의 구성 및 가독성을 위해 [BDD] (http://en.wikipedia.org/wiki/Behavior-driven_development) 지침을 고려하십시오. 
+테스트중인 내용(해당되는 경우 환경)을 기술하고 동작을 나타내는 spec을 작성하십시오.
+- 모듈 전역 변수에서만 볼 수 있는 부작용이있는 정적함수를 테스트하려면 수정 된 변수에 대한 접근자를 만듭니다
+예를들어, 정적 변수를 수정하는 misc1.c의 함수를 테스트하고,`test / c-helpers / misc1.c` 파일을 만들고, 함수 호출 후에 값을 검색하는 함수를 추가한다고 가정 해 보겠습니다. `test / c-helpers` 파일은 테스트 공유 라이브러리를 빌드 할 때만 컴파일됩니다.
+- Luajit은 함수 프로토 타입에 사용되는 유형 및 상수 선언에 대해 알아야합니다. [helpers.lua] (https://github.com/neovim/neovim/blob/master/test/unit/helpers.lua) 파일은 자동으로`types.h '를 파싱하므로 테스트 된 함수에서 사용 된 유형은 반드시 이동되어야 하며 테스트 파일의 선언을 다시 작성하지 않아도됩니다.
+- 매크로 상수는 열거 형으로 작성해야 자동으로 테스트에서 참조할 수 있습니다.
+- Busted는 다양한 "output providers"를 지원합니다. The **[gtest](https://github.com/Olivine-Labs/busted/pull/394) output provider**는 테스트를 진단하는 데 유용 할 수있는 자세한 정보를 보여줍니다. Makefile을 수정하거나`make CMAKE_EXTRA_FLAGS = -DBUSTED_OUTPUT_TYPE = gtest`를 사용하여 컴파일하면 활성화됩니다.
+- **Use busted's `pending()` feature** to skip tests ([example](https://github.com/neovim/neovim/commit/5c1dc0fbe7388528875aff9d7b5055ad718014de#diff-bf80b24c724b0004e8418102f68b0679R18)). `if-else`로 테스트를 건너 뛰지 마십시오. 기능 테스트가 외부요인에(e.g. the existence of `md5sum` on `$PATH`) 의존하는 경우, 외부 요소가 없다면`pending ()`을 통해 테스트를 건너 뜁니다. 이렇게하면 * total * 테스트 횟수 (성공 + 실패 + 오류 + 보류 중)가 모든 환경에서 동일하게 유지됩니다.
     - *Note:* `pending()` is ignored if it is missing an argument _unless_ it is [contained in an `it()` block](https://github.com/neovim/neovim/blob/d21690a66e7eb5ebef18046c7a79ef898966d786/test/functional/ex_cmds/grep_spec.lua#L11). Provide empty function argument if the `pending()` call is outside of `it()` ([example](https://github.com/neovim/neovim/commit/5c1dc0fbe7388528875aff9d7b5055ad718014de#diff-bf80b24c724b0004e8418102f68b0679R18)).
 - Use `make testlint` for using the shipped luacheck program ([supported by syntastic](https://github.com/scrooloose/syntastic/blob/d6b96c079be137c83009827b543a83aa113cc011/doc/syntastic-checkers.txt#L3546)) to lint all tests.
 
