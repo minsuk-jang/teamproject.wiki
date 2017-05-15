@@ -4,11 +4,8 @@
 ![2](https://cloud.githubusercontent.com/assets/26684848/26053195/de66c4fe-39a2-11e7-90de-716fd8d7b799.png)
 `Sudo apt-get install Libtool libtool-bin autoconf automake cmake g++ pkg-config unzip`
 
-![3](https://cloud.githubusercontent.com/assets/26684848/26053200/e34697b0-39a2-11e7-9fad-c7895162808e.png)
-`sudo apt-get install git-core`
-
-![4](https://cloud.githubusercontent.com/assets/26684848/26053207/e8473134-39a2-11e7-84a1-d0a7d20280ca.png)
+![3](https://cloud.githubusercontent.com/assets/26684848/26054438/88aa3c8a-39a7-11e7-9420-fc3c218e7571.png)
 `sudo apt-get install software-properties-common`
 
-![5](https://cloud.githubusercontent.com/assets/26684848/26053217/f27c0c60-39a2-11e7-8bcd-a0ca2fa42be9.png)
+![4](https://cloud.githubusercontent.com/assets/26684848/26054454/94a59868-39a7-11e7-9eac-02f05a386e12.png)
 
