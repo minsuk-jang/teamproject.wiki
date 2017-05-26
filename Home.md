@@ -13,7 +13,7 @@
 ## 개발자
 
 - **[빌드](Building-Neovim)**
-- **[기여](https://github.com/neovim/neovim/blob/master/CONTRIBUTING.md)**
+- **[기여](https://github.com/jms8732/teamproject/blob/master/CONTRIBUTING.md)**
     - [Unit testing](Unit-tests)
     - [Refactoring guidelines](https://github.com/jms8732/teamproject/wiki/Refactoring)
     - [Merging patches from upstream Vim](Merging-patches-from-upstream-Vim)
