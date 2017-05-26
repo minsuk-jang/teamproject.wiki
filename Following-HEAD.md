@@ -1,70 +1,84 @@
-This page documents changes which may require users to update configuration, plugins, or expectations.
-Only **breaking changes** are mentioned here, this is **not** a reference for new features (see [`:help nvim`](http://neovim.io/doc/user/nvim.html) instead). 
+이 페이지는 사용자가 구성, 플러그인 또는 기대를 업데이트 해야 하는 변경 사항을 문서화 합니다.
+** ** 변경 사항 ** 만 여기에 언급되어 있습니다. 
+** ** 새로운 기능에 대한 참조가 아닙니다 ** ([`: help nvim`] (http://neovim.io/doc/user/nvim.html) 참조) ).
 
-If you don't have Neovim, see [Building Neovim](Building-Neovim) or [Installing Neovim](Installing-Neovim).
+Neovim이 없다면 [Building Neovim] (Building-Neovim) 또는 (Neovim 설치 중) (Installing-Neovim)을 참조하십시오.
 
-**Note:** Use `:CheckHealth` to detect and fix common problems.
+
+** 참고 : ** 일반적인 문제를 감지하고 수정하려면`: CheckHealth`를 사용하십시오.
 
 ------------
 
 ### 2017/05/15
 
-The `highlight` option is now read-only ([#6737](https://github.com/neovim/neovim/pull/6737)), so that the built-in highlight groups (and their behaviors) are predictable and can be used as keys for features like `winhighlight`. 
+`highlight` 옵션은 이제 ([# 6737] (https://github.com/neovim/neovim/pull/6737)) 읽기 전용으로 되어 , 
+내장 된 하이라이트 그룹 (및 그 행동)이 예측 가능하고 `winhighlight`와 같은 기능의 키로 사용할 수 있습니다.
 
 ### 2017/05/08
 
-Lua support ([#4411][4411]) has been merged.  This means that Lua is always available for scripting, but also means that nvim now requires either Lua or LuaJIT at runtime.  LuaJIT is the default, but one can build against Lua instead by passing `-DPREFER_LUA=ON` to cmake.
+Lua 지원 ([# 4411] [4411])이 병합 되었습니다. 
+즉, Lua는 항상 스크립팅에 사용할 수 있지만 nvim은 런타임에 Lua 또는 LuaJIT를 필요로 합니다.  
+LuaJIT가 기본값이지만 대신 cmake에`-DPREFER_LUA = ON`을 전달하여 Lua에 대해 빌드 할 수 있습니다.
 
 ### 2017/04/03
 
-Default 'mouse' setting changed from `mouse=a` to `mouse=` (empty). This will change again in the future after `mouse=a` is improved to make 80% of users happy. To continue using mouse, add this to your init.vim:
+기본 '마우스' 설정이 `mouse = a` 에서 `mouse =`(empty)로 변경 되었습니다. 
+이것은 `mouse = a`가 개선되어 80 %의 사용자를 행복하게 만든 이후에 다시 바뀔 것입니다. 
+마우스를 계속 사용하려면 init.vim에 다음을 추가하십시오 :
 
     set mouse=a
 
 ### 2017/04/02
 
-Support for `$NVIM_TUI_ENABLE_CURSOR_SHAPE` was removed. Use the `guicursor` option to control cursor styling. See [FAQ](https://github.com/neovim/neovim/wiki/FAQ#how-can-i-change-the-cursor-shape-in-the-terminal). 
+`$ NVIM_TUI_ENABLE_CURSOR_SHAPE`에 대한 지원이 삭제 되었습니다. 
+커서 스타일링을 제어하려면`guicursor` 옵션을 사용하십시오.
+[FAQ] (https://github.com/neovim/neovim/wiki/FAQ#how-can-i-change-the-cursor-shape-in-the-terminal)를 참조하십시오.
 
-- To **disable** cursor style changes, set `guicursor` to empty:
+- ** 커서 스타일 변경을 비활성화 하려면 `guicursor`를 비워 두십시오 :
   ```
   :set guicursor=
   ```
-- **Note:** `guicursor` is enabled by _default_ only if Nvim is certain it won't cause problems on your terminal. If you know that cursor shaping works on your terminal, set `guicursor` in your init.vim:
+- **주의 : **`guicursor`는 Nvim이 터미널에 문제를 일으키지 않을 것이라는 확신이 있는 경우에만 _default_에 의해 활성화됩니다. 
+커서 모양이 터미널에서 작동한다는 것을 안다면 init.vim에서 `guicursor`를 설정하십시오 :
   ```
   :set guicursor=n-v-c:block-Cursor/lCursor-blinkon0,i-ci:ver25-Cursor/lCursor,r-cr:hor20-Cursor/lCursor
   ```
 
 ### 2016/12/12
 
-[#5529][5529] merged Vim's support for "partial functions" which made Nvim more strict about when the implicit `self` variable is available.  Functions that reference `self` (which is common with job callbacks) must either be declared as `dict` functions:
+[5529] [5529] Vim의 "부분 함수" 지원이 병합되어 Nvim은 암시적인 'self'변수를 사용할 수 있는 시기를 더욱 엄격하게 만듭니다. 
+`self`를 참조하는 함수(job callbacks)는 `dict` 함수로 선언 되어야 합니다 :
 
 ```vim
 function! s:on_stdout(id, data, event) dict abort
 ```
 
-or as part of the job options dictionary:
+또는 job options dictionary의 일부로 :
 
 ```vim
 let s:opts = { ... }
 function! s:opts.on_stdout(id, data, event) abort
 ```
 
-Job callbacks also must have at least 3 parameters now. See https://github.com/neovim/neovim/issues/5763#issuecomment-266722407
+Job callbacks에는 적어도 3 개의 매개 변수가 있어야 합니다. 
+https://github.com/neovim/neovim/issues/5763#issuecomment-266722407을 참조하십시오.
 
 
 ### 2016/11/05
 
-[`'encoding'`][encoding] cannot be changed to a value other than "utf-8", even during initialization. [#2905](https://github.com/neovim/neovim/pull/2905)
+[` 'encoding '`] [encoding]은 초기화 중에도 "utf-8" 이외의 값 으로 변경할 수 없습니다. [# 2905] (https://github.com/neovim/neovim/pull/2905)
 
-(Background: [#2929][2929] restricted `'encoding'` to be modifiable only during initialization. One year later, we've found no problems with UTF-8 as the internal encoding, and are now making this mandatory. This only affects the internals of Nvim, it doesn't affect file encodings or plugins.)
+(배경 : [# 2929] [2929] 초기화 중에 만 'encoding'을 수정할 수 있도록 제한했습니다. 
+1 년 후, UTF-8을 내부 인코딩으로 사용하는 데 문제가 없었으며 이를 필수로 설정하고 있습니다. 
+Nvim의 내부에만 영향을 주며, 파일 인코딩이나 플러그인에는 영향을 미치지 않습니다.)
 
 ### 2016/08/11
 
-`:oldfiles!` was removed in favor of restoring Vim's `:browse oldfiles` behavior.  [#5214](https://github.com/neovim/neovim/pull/5214)
+`: oldfiles!`는 Vim의 `: browse oldfiles` 동작을 복원하기 위해 제거되었습니다. [# 5214] (https://github.com/neovim/neovim/pull/5214)
 
 ### 2016/08/05
 
-The `:Man` command is enabled by default (PR [#4449](https://github.com/neovim/neovim/pull/4449)), you no longer need
+`: Man` 명령은 기본적으로 활성화 되어 있습니다 (PR [# 4449] (https://github.com/neovim/neovim/pull/4449)).
 
 ```vim
 runtime! ftplugin/man.vim
@@ -74,17 +88,19 @@ in your `vimrc`.
 
 ### 2016/05/11
 
-"True color" support now requires `set termguicolors` in your init.vim. `NVIM_TUI_ENABLE_TRUE_COLOR` is ignored. [#4690](https://github.com/neovim/neovim/pull/4690)
+"True color" 지원은 이제 init.vim에 `set termguicolors`가 필요합니다. 
+`NVIM_TUI_ENABLE_TRUE_COLOR`는 무시됩니다. [# 4690] (https://github.com/neovim/neovim/pull/4690)
 
 ### 2016/02/14
 
-`:filetype plugin indent on` and `:syntax on` are now executed by default [after your vimrc](https://github.com/neovim/neovim/blob/4bfac00aa389487c4f11d34e7a3e96e4a1116800/runtime/doc/starting.txt#L431-L444). 
+`: filetype plugin indent on` , `: syntax on`은 이제 기본적으로 실행됩니다.
+ [vimrc (https://github.com/neovim/neovim/blob/4bfac00aa389487c4f11d34e7a3e96e4a1116800/runtime/doc/starting.txt#L431-L444 ).
 
-* If your vimrc calls `:filetype`, Neovim will _not_ change your preference. 
-* If your vimrc calls `:filetype off` or `:syntax off`, that will be respected.
-* If `filetype plugin indent on` and/or `syntax on` is in your vimrc, you can delete those lines.
+* vimrc가 `: filetype`을 호출하면, Neovim은 선호도를 변경하지 않습니다.
+* 만약 당신의 vimrc가 `: filetype off` 또는 `: syntax off`를 호출한다면, 그것은 존중 될 것입니다.
+* vimrc에 `filetype plugin indent on` 및 / 또는 `syntax on`가 있으면 그 라인을 삭제할 수 있습니다.
 
-See `:help startup` for complete details.
+완전한 세부 사항은`: help startup`을 보십시오.
 
 ### 2016/02/10
 
