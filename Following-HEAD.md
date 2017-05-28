@@ -104,37 +104,46 @@ in your `vimrc`.
 
 ### 2016/02/10
 
-The [`DECSCUSR`](http://vt100.net/docs/vt510-rm/DECSCUSR) sequence is now sent "unwrapped" to the terminal; this affects tmux users in that cursor style changes are now localized to a tmux pane instead of being global to the parent terminal.
+[`DECSCUSR`] (http://vt100.net/docs/vt510-rm/DECSCUSR) sequence가 ​​터미널에 "unwrapped" 되어 전송 됩니다. 
+이것은 tmux 사용자에게 영향을 미치며, 커서 스타일 변경 사항은 상위 터미널에 대해 tmux 분할 창으로 현지화 됩니다.
 
-Depending on your terminal this may make break cursor style changes; if that happens then see `NVIM_TUI_ENABLE_CURSOR_SHAPE` in the nvim manual (`man 1 nvim`).
 
-See [#3165](https://github.com/neovim/neovim/pull/3165) for more information.
+귀하의 터미널에 따라 이것은 break 커서 스타일을 변경할 수 있습니다;
+ 그런 일이 발생하면 nvim 매뉴얼에서 `NVIM_TUI_ENABLE_CURSOR_SHAPE` (`man 1 nvim`)을 보십시오.
+
+자세한 내용은 [# 3165] (https://github.com/neovim/neovim/pull/3165)를 참조하십시오.
 
 ### 2016/02/04
 
-The `NVIM_TUI_ENABLE_TRUE_COLOR` environment variable no longer sets `has('gui_running')`. This means some (broken) colorschemes might look weird until they're fixed, but more importantly it _also_ means that various plugins that make decisions based on the result of `has('gui_running')` will not be misled into thinking the user is running outside of a terminal.
+`NVIM_TUI_ENABLE_TRUE_COLOR` 환경 변수는 더 이상 `has ( 'gui_running')`을 설정하지 않습니다.
+ 이것은 고정 될 때까지 (깨진) 색상 표가 이상하게 보일 수 있다는 것을 의미하지만 더 중요한 것은 `has ( 'gui_running')의 결과에 따라 결정을 내리는 다양한 플러그인이 사용자를 오해하지 않도록 한다는 뜻입니다. 
+터미널 외부에서 실행 중입니다.
 
-**Note:** [jellybeans](https://github.com/nanotech/jellybeans.vim) and [this molokai fork](https://github.com/justinmk/molokai) are known to work with true color even after the change . Colorschemes that _don't_ work after this change should be fixed (they should set `ctermfg`/`ctermbg` _and_ `guifg`/`guibg`, _without_ checking `has('gui_running')`)
+** 참고 : ** [jellybeans] (https://github.com/nanotech/jellybeans.vim) 및 [이 molokai 포크] (https://github.com/justinmk/molokai)는 실제 색상으로도 작동하는 것으로 알려져 있습니다 
+ 이 변경 후에 작동하지 않는 색상 표는 수정해야 합니다.
+ ( 'ctermfg` /`ctermbg`과`guifg` /`guibg`, _without_ checking` has ('gui_running ')`)을 설정해야 합니다.
 
-See [#4155](https://github.com/neovim/neovim/pull/4155) for more information.
+자세한 내용은 [# 4155] (https://github.com/neovim/neovim/pull/4155)를 참조하십시오.
 
 ### 2016/01/14
 
-The `'swapsync'` option has been removed. Swap files are now always `fsync(2)`'d after writing them.
+``swapsync '` 옵션이 삭제 되었습니다. 스왑 파일은 쓰여진 후에 항상 `fsync (2)`d가 됩니다.
 
-See [#4009](https://github.com/neovim/neovim/pull/4009) for more information.
+자세한 내용은 [# 4009] (https://github.com/neovim/neovim/pull/4009)를 참조하십시오.
 
 ### 2016/01/08
 
-You might notice that `:version` reports `v0.1.2-...` instead of `v0.1.1-...`. This does not mean `v0.1.2` was released, but that the version now better conforms to http://semver.org/.
+`: version`은 `v0.1.1 -... '대신 `v0.1.2 -...`를 보고합니다. 
+이것은`v0.1.2`가 발표 된 것이 아니라 http://semver.org/에 잘 부합 함을 의미합니다.
 
-See [#3839](https://github.com/neovim/neovim/pull/3839) for more information.
+자세한 내용은 [# 3839] (https://github.com/neovim/neovim/pull/3839)를 참조하십시오.
 
 ### 2015/12/12
 
-The Getscript plugin has been removed, so the commands `GLVS`, `GetLatestVimScripts`, and `GetScripts` are no longer supported. Getscript users should consider migrating to a 3rd party plugin manager, such as [vim-plug][].
-
-See [#2231][2231] and [#3826][3826] for more information.
+Getscript 플러그인이 제거되어 `GLVS`,`GetLatestVimScripts` 및 `GetScripts` 명령이 더 이상 지원되지 않습니다.
+Getscript 사용자는 [vim-plug] []와 같은 타사 플러그인 관리자로 이동하는 것을 고려해야 합니다.
+ 
+자세한 내용은 [# 2231] [2231] 및 [# 3826] [3826]을 참조하십시오.
 
 [vim-plug]: https://github.com/junegunn/vim-plug
 [2231]: https://github.com/neovim/neovim/issues/2231
@@ -142,34 +151,38 @@ See [#2231][2231] and [#3826][3826] for more information.
 
 ### 2015/11/11
 
-The `-X` command-line flag, which was a no-op, has been removed.
+`-X` 명령 행 플래그는 아무 작업도 아니며 제거되었습니다.
 
-See [#3641][3641] for more information.
+자세한 내용은 [# 3641] [3641]을 참조하십시오.
 
 [3641]: https://github.com/neovim/neovim/pull/3641
 
 ### 2015/11/07
 
-The `open` command has been removed. It works the same as `visual`, so use that instead.
+`open` 명령이 제거되었습니다. 그것은 `visual`과 동일하게 동작하므로 대신 사용하십시오.
 
-See [#3569][3569] for more information.
+자세한 내용은 [# 3569] [3569]을 참조하십시오.
 
 [3569]: https://github.com/neovim/neovim/pull/3569
 
 ### 2015/10/26
 
-Neovim now supports XDG configuration. The **default config paths changed**, so `~/.nvimrc` and `~/.nvim/` will _not_ be found by default. See [`:help nvim-from-vim`](https://github.com/neovim/neovim/blob/42047acb4f07c689936b051864c6b4448b1b6aa1/runtime/doc/nvim_from_vim.txt#L12-L18) for quick migration steps.
+Neovim은 이제 XDG 구성을 지원 합니다. 
+** 기본 설정 경로는 ** 변경되었으므로 `~ / .nvimrc`와`~ / .nvim /`은 기본적으로 발견되지 않습니다. 
+빠른 이동 단계는 [`: help nvim-from-vim`
+(https://github.com/neovim/neovim/blob/42047acb4f07c689936b051864c6b4448b1b6aa1/runtime/doc/nvim_from_vim.txt#L12-L18)을 참조하십시오.
 
 tl;dr:
 
-- Default user config directory is now `~/.config/nvim/` 
-- Default "vimrc" location is now `~/.config/nvim/init.vim` 
+- 기본 사용자 설정 디렉토리는 이제`~ / .config / nvim /`입니다.
+- 기본 "vimrc"위치는 이제`~ / .config / nvim / init.vim`입니다.
 
 ### 2015/10/17
 
-The [`'viminfo'`][viminfo] option is now an alias for [`'shada'`][shada]. [`'viminfo'`][viminfo] can no longer include `n` and it can no longer be shared with Vim.
+[``viminfo '] [viminfo] 옵션은 이제 [``shada '`] [shada]의 별명입니다. 
+[``viminfo '`] [viminfo]는 더 이상`n`을 포함 할 수 없으며 더 이상 Vim과 공유 될 수 없습니다.
 
-See [#3469][3469] for more information.
+자세한 내용은 [# 3469] [3469]을 (를) 참조하십시오.
 
 [3469]: https://github.com/neovim/neovim/issues/3469
 [viminfo]: http://neovim.io/doc/user/options.html#%27viminfo%27
@@ -177,9 +190,9 @@ See [#3469][3469] for more information.
 
 ### 2015/09/09
 
-The [`'encoding'`][encoding] option can no longer be changed after [initialization][].
+[``encoding '`] [encoding] 옵션은 [initialization] [] 후에 더 이상 변경할 수 없습니다.
 
-See [#2929][2929] for more information.
+자세한 내용은 [# 2929] [2929]를 참조하십시오.
 
 [2929]: https://github.com/neovim/neovim/pull/2929
 [encoding]: http://neovim.io/doc/user/options.html#%27encoding%27
@@ -187,62 +200,63 @@ See [#2929][2929] for more information.
 
 ### 2015/07/26
 
-The behavior of the [`mkdir()`][mkdir] function has changed:
+[`mkdir ()`] [mkdir] 함수의 동작이 변경 되었습니다 :
 
-1. Assuming /tmp/foo does not exist and /tmp can be written to,
-   `mkdir('/tmp/foo/bar', 'p', 0700)` will create both /tmp/foo and /tmp/foo/bar
-   with the octal permissions 0700.
-   Vim's mkdir() will create /tmp/foo with 0755.
-2. If you try to create an existing directory with `'p'`, such as with `mkdir('/', 'p'))`, mkdir() will silently fail. In Vim this was an error.
-3. Upon failure, mkdir() related error messages now include strerror() text.
+1. / tmp / foo가 존재하지 않고 / tmp에 기록 될 수 있다고 가정하면,
+   mkdir ( '/ tmp / foo / bar', 'p', 0700)`은 / tmp / foo와 / tmp / foo / bar를 8 진 권한 0700으로 생성합니다.
+   Vim의 mkdir ()은 / tmp / foo를 0755로 생성합니다.
+2. mkdir ( '/', 'p'))`와 같이 ``p ''로 기존 디렉토리를 만들려고하면 mkdir ()이 자동으로 실패합니다. Vim에서 이것은 오류였습니다.
+3. 오류가 발생하면 mkdir () 관련 오류 메시지에 strerror () 텍스트가 포함됩니다.
 
-See [#3041][3041] for more information.
+자세한 내용은 [# 3041] [3041]을 참조하십시오.
 
 [mkdir]: http://neovim.io/doc/user/eval.html#mkdir%28%29
 [3041]: https://github.com/neovim/neovim/pull/3041
 
 ### 2015/07/20
 
-The `Print` command has been removed. It works the same as `print`, so use that instead.
+`Print` 명령이 제거되었습니다. 그것은`print`와 똑같이 작동하기 때문에 대신 그것을 사용하십시오.
 
-See [#3049][3049] for more information.
+자세한 내용은 [# 3049] [3049]을 참조하십시오.
 
 [3049]: https://github.com/neovim/neovim/pull/3049
 
 ### 2015/07/20
 
-The default value for the `'history'` option has changed from `50` to `10000`.
-To emulate the old behavior, add the following to your `nvimrc`:
+``history '' 옵션의 기본값은 `50`에서 `10000`으로 변경 되었습니다.
+이전 동작을 모방하려면 다음을 `nvimrc`에 추가하십시오 :
 
 ```vim
 set history=50
 ```
 
-See [#2868][2868] and [#2676][2676] for more information.
+자세한 내용은 [# 2868] [2868] 및 [# 2676] [2676]을 참조하십시오.
 
 [2868]: https://github.com/neovim/neovim/pull/2868
 [2676]: https://github.com/neovim/neovim/issues/2676
 
 ### 2015/07/19
 
-The POSIX `'cpoptions'` flags have been removed. The `VIM_POSIX` environment variable now has no effect.
+POSIX의 'cpoptions'플래그가 제거되었습니다. `VIM_POSIX` 환경 변수는 이제 효과가 없습니다.
 
-Attempting to add any of the following flags to `'cpoptions'` will trigger an error: `\` `.` `/` `&` `|` `{` `#`
+``cpoptions ''에 다음 플래그 중 하나를 추가하려고 시도하면 에러가 발생합니다 :
 
-See [#2943][2943] for more information.
+`\``.``/``&````{``#`
+
+자세한 내용은 [# 2943] [2943]을 참조하십시오.
 
 [2943]: https://github.com/neovim/neovim/pull/2943
 
 ### 2015/07/15
 
-The [`tearoff`][tearoff] command has been removed. It was never actually implemented, so the only functional difference should be that
+[tearoff] [tearoff] 명령이 제거되었습니다. 실제로 구현 된 적이 없기 때문에 유일한 기능상의 차이점은 없습니다.
 
 ```vim
 exists(':tearoff')
 ```
-now returns `0` instead of `2`.
+이제 '2'대신 '0'을 반환합니다.
 
-See [#3003][3003] and [#3007][3007] for more information.
+자세한 내용은 [# 3003] [3003] 및 [3007] [3007]을 참조하십시오.
 
 [tearoff]: http://vimdoc.sourceforge.net/htmldoc/gui_w32.html#:tearoff
 [E319]: http://neovim.io/doc/user/message.html#E319
