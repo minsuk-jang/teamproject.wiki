@@ -169,8 +169,9 @@ debug: dbg-start dbg-attach
 ```
 
 여기서 `gdb_start.sh`는 디버거가 시작될 때 호출되는 `gdb` 명령을 포함합니다. 
-`dbg-start` 규칙에 의해 시작된 서버에 접속해야 합니다.  예 :```
+`dbg-start` 규칙에 의해 시작된 서버에 접속해야 합니다.  예 :
 
+```
 target remote localhost:6666
 br main
 ```
