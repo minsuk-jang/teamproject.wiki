@@ -1,33 +1,31 @@
-A contributing factor to legacy Vim's huge codebase is its explicit support for
-dozens of widget toolkits for GUI interfaces. Neovim avoids that by delegating
-GUI implementation to external clients. The client(s) control the Neovim `nvim`
-process via a msgpack-rpc API, allowing them to:
+구형 Vim의 거대한 코드베이스에 기여하는 요소는 GUI 인터페이스를 위한 수십 개의 widget toolkit을 분명하게 지원한다는 것입니다. 
+Neovim은 외부 클라이언트에 GUI 구현을 위임함으로써 이를 방지합니다.
+ 클라이언트는 Neovim`nvim '을 제어합니다.
+프로세스는 msgpack-rpc API를 통해 다음과 같이 할 수 있습니다.
 
-- Execute Vim commands
-- Evaluate Vimscript expressions
-- Manipulate buffers, windows and tabs
-- Receive/handle editor events
+- Vim 명령 실행
+- Vimscript 표현식 평가
+- 버퍼, 윈도우 및 탭 조작
+- 편집기 이벤트 수신 / 처리
 
-On top of that, the remote API has been designed for easy extensibility, so there
-will always be new possibilities. 
+게다가 원격 API는 쉽게 확장 할 수 있도록 설계 되었으므로 항상 새로운 가능성이 존재합니다.
 
-**A Neovim [*remote plugin*](https://github.com/neovim/neovim/blob/master/runtime/doc/remote_plugin.txt#L7) (`rplugin`) is any program that talks to `nvim` through the remote API** (which can be reached via any arbitrary transport mechanism: TCP address, named pipe, stdin/stdout, ...).
+**Neovim [* remote plugin *] (`https://github.com/neovim/neovim/blob/master/runtime/doc/remote_plugin.txt#L7) (`rplugin`)은 `nvim`과 대화하는 프로그램입니다.
+원격 API ** (임의의 전송 메커니즘을 통해 도달 할 수 있습니다 : TCP 주소, 명명 된 파이프, stdin / stdout ...).
 
-It's possible to test the current API interactively using the python REPL and
-the [client library](https://github.com/neovim/python-client), but that isn't
-very useful for extending the editor. A typical Neovim plugin will have the
-following pseudo code running:
+파이썬 REPL과 [클라이언트 라이브러리] (https://github.com/neovim/python-client)]를 사용하여 
+대화식으로 현재 API를 테스트 할 수는 있지만 편집기를 확장하는 데는 그리 유용하지 않습니다. 
+일반적인 Neovim 플러그인은 다음의 의사 코드를 실행합니다 :
 
 ```
 while true
     handle(next_vim_event())
 ```
 
-If you think about it, that's pretty much how legacy Vim plugins currently work: They
-register autocommands to be executed whenever something interesting happens. The
-difference is that Neovim can also propagate events to other processes and
-receive commands asynchronously, and this opens some interesting possibilities
-for plugins:
+생각해 보면 legacy Vim 플러그인이 현재 어떻게 작동하는는 꽤 많이 있습니다. 
+흥미있는 일이 발생할 때마다 자동 명령을 등록하여 실행합니다. 
+차이점은 Neovim이 이벤트를 다른 프로세스로 전파하고 비동기 적으로 명령을 수신 할 수 있다는 점입니다. 
+그러면 플러그인에 대한 흥미로운 가능성이 열립니다.
 
 - They can be written in any programming language.
     - Modern GUIs written in high-level languages that integrate better
