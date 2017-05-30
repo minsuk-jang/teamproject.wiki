@@ -9,7 +9,7 @@
 - [Localization](#현지화)
 - [Compiler options](#컴파일러-옵션)
 - [Xcode and MSVC project files](#Xcode-및-MSVC-프로젝트-파일)
-- [Custom Makefile](#사용자 정의-Makefile)
+- [Custom Makefile](#사용자-정의-Makefile)
 - [Third-party dependencies](#타사-종속성)
 - [About CMake](#CMake에-대하여)
 - [Build prerequisites](#필수-구성-요소-작성)
