@@ -51,6 +51,7 @@ _ 참고 : _ ** [vim-patch.sh](https://github.com/neovim/neovim/blob/master/scri
     - 작성자를 포함한 원본 Vim 커밋 메시지
 
 ** 리뷰 작성자 : ** [런타임 / 패치를 검토하는 힌트](https://github.com/neovim/neovim/pull/1744#issuecomment-68202876)
+
 N/A("Not Applicable") 패치
 ------------------------------
 
@@ -80,7 +81,7 @@ pull 요청의 제목은 다음과 같아야 합니다.
 | `calloc`                                | `xcalloc`          |
 | `realloc` `vim_realloc`                 | `xrealloc`         |
 | `mch_memmove`                           | `memmove`          |
-| `vim_memset` `copy_chars` `copy_spaces` | [`memset`[memset] |
+| `vim_memset` `copy_chars` `copy_spaces` | [`memset`][memset] |
 | `vim_strncpy` `strncpy`                 | `xstrlcpy`         |
 | `vim_strcat` `strncat`                  | `xstrlcat`         |
 | `vim_islower` `vim_isupper`             | `mb_islower` `mb_isupper` |
@@ -93,7 +94,7 @@ pull 요청의 제목은 다음과 같아야 합니다.
 
 - 또한 보십시오 : https://github.com/neovim/neovim/pull/1729#discussion_r22423779
 - Vim의 `ga_init2`는 `ga_init`으로 이름이 바뀌었고 원래의 `ga_init`은 사라졌습니다.
-- "이전 스타일"의 Vim 테스트 (`src / testdir / *. in`)는 루아 테스트로 변환되어야 한다 ([# 1286] (https://github.com/neovim/neovim/issues/1286)와 [# 1328 ](https://github.com/neovim/neovim/pull/1328)).
+- "이전 스타일"의 Vim 테스트 (`src / testdir / *. in`)는 루아 테스트로 변환되어야 한다 ([# 1286] (https://github.com/neovim/neovim/issues/1286)와 [# 1328](https://github.com/neovim/neovim/pull/1328)).
  [Checklist for migrating legacy tests][checklist]를 참조하십시오.
     - 그러나 "새로운 스타일"의 Vim 테스트 (`src / testdir / *. vim`)를 Lua로 변환하지 마십시오. 
 "새로운 스타일"의 Vim 테스트는 이전 테스트보다 빠르며, 변환은 시간과 노력을 필요로 합니다.
@@ -105,9 +106,9 @@ pull 요청의 제목은 다음과 같아야 합니다.
 
 다음은 가져온 모든 문서에서 제거되어야 하며 새 문서에서 사용되지 않아야 합니다.
 
-- `{in not Vi}`: Vi와의 호환성에 대해서는 신경쓰지 않습니다 ([`818f7ae`] [vi-annotations] 참조).
+- `{in not Vi}`: Vi와의 호환성에 대해서는 신경쓰지 않습니다 ([`818f7ae`][vi-annotations] 참조).
 - `{...와 함께 컴파일 될 때만}`- 대다수의 기능은 선택 사항이 아닙니다. 
-([소개] (소개 # legacy-support-and-compile-time-features) 참조)
+([소개](소개 # legacy-support-and-compile-time-features) 참조)
 
 [vi-annotations]: https://github.com/neovim/neovim/commit/818f7aefd2fe7eacd7135c5e3154934f24c85ca7
 [memset]: https://github.com/neovim/neovim/pull/1635
