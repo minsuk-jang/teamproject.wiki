@@ -7,7 +7,7 @@ Vim 패치의 상태를 보려면 [** vim patch report **](http://neovim.io/doc/
 
     ./scripts/vim-patch.sh -l
 
-관련된 모든 Vim 패치에 대해 누구나 [pull request] (# pull-requests)를 환영합니다. 
+관련된 모든 Vim 패치에 대해 누구나 [pull request](# pull-requests)를 환영합니다. 
 그러나 일부 패치 유형은 ** 적용 할 수 없습니다 : **
 
 - ** 컴파일러 경고 수정 ** : Neovim은 전혀 경고하지 않기 위해서 노력하고 있으며 Vim과 매우 다른 빌드 시스템을 가지고 있습니다.
@@ -38,11 +38,11 @@ Vim 패치의 상태를 보려면 [** vim patch report **](http://neovim.io/doc/
 Pull 요청
 -------------
 
-_ 참고 : _ ** [vim-patch.sh] (https://github.com/neovim/neovim/blob/master/scripts/vim-patch.sh) **는 
+_ 참고 : _ ** [vim-patch.sh](https://github.com/neovim/neovim/blob/master/scripts/vim-patch.sh) **는 
 이러한 단계를 자동으로 수행합니다. 
 
 - pull 요청 * title *은 `vim-patch : 7.4.xxx` (공백 없음)를 포함해야 합니다. 
-- [* 커밋 메시지 *] (https://github.com/neovim/neovim/commit/4ccf1125ff569eccfc34abc4ad794044c5ab7455)에는 
+- [* 커밋 메시지 *](https://github.com/neovim/neovim/commit/4ccf1125ff569eccfc34abc4ad794044c5ab7455)에는 
 다음 내용이 포함되어야합니다.
     - 다음과 같이 포맷 된 Vim 패치 번호를 나타내는 토큰. <br/>     
      `vim-patch : 7.4.123` (공백 없음)    
@@ -50,8 +50,8 @@ _ 참고 : _ ** [vim-patch.sh] (https://github.com/neovim/neovim/blob/master/scr
         - https://github.com/vim/vim/commit/c8020ee825b9d9196b1329c0e097424576fc9b3a
     - 작성자를 포함한 원본 Vim 커밋 메시지
 
-** 리뷰 작성자 : ** [런타임 / 패치를 검토하는 힌트] (https://github.com/neovim/neovim/pull/1744#issuecomment-68202876)
-N/A ("Not Applicable") 패치
+** 리뷰 작성자 : ** [런타임 / 패치를 검토하는 힌트](https://github.com/neovim/neovim/pull/1744#issuecomment-68202876)
+N/A("Not Applicable") 패치
 ------------------------------
 
 많은 Vim 패치가 Neovim에는 적용되지 않습니다. 
@@ -65,13 +65,13 @@ pull 요청의 제목은 다음과 같아야 합니다.
     version.c: mark NA 패치
 
 그래서 쉽게 찾을 수 있습니다. 
-예를 들어 [PR # 4634] (https://github.com/neovim/neovim/pull/4634)를 보십시오.
+예를 들어 [PR # 4634](https://github.com/neovim/neovim/pull/4634)를 보십시오.
 
 코드 차이
 ----------------
 
 다음 기능이 제거되거나 더 새로운 대안을 위해 더 이상 사용되지 않습니다.
-자세한 정보는 [`memory.c` Doxygen 페이지] (http://neovim.io/doc/dev/memory_8c.html)를 참조하십시오.
+자세한 정보는 [`memory.c` Doxygen 페이지](http://neovim.io/doc/dev/memory_8c.html)를 참조하십시오.
 
 | 지원 중단되거나 제거됨                    | 대체               |
 |:----------------------------------------|:------------------:|
@@ -80,7 +80,7 @@ pull 요청의 제목은 다음과 같아야 합니다.
 | `calloc`                                | `xcalloc`          |
 | `realloc` `vim_realloc`                 | `xrealloc`         |
 | `mch_memmove`                           | `memmove`          |
-| `vim_memset` `copy_chars` `copy_spaces` | [`memset`][memset] |
+| `vim_memset` `copy_chars` `copy_spaces` | [`memset`[memset] |
 | `vim_strncpy` `strncpy`                 | `xstrlcpy`         |
 | `vim_strcat` `strncat`                  | `xstrlcat`         |
 | `vim_islower` `vim_isupper`             | `mb_islower` `mb_isupper` |
@@ -93,7 +93,7 @@ pull 요청의 제목은 다음과 같아야 합니다.
 
 - 또한 보십시오 : https://github.com/neovim/neovim/pull/1729#discussion_r22423779
 - Vim의 `ga_init2`는 `ga_init`으로 이름이 바뀌었고 원래의 `ga_init`은 사라졌습니다.
-- "이전 스타일"의 Vim 테스트 (`src / testdir / *. in`)는 루아 테스트로 변환되어야 한다 ([# 1286] (https://github.com/neovim/neovim/issues/1286)와 [# 1328 ] (https://github.com/neovim/neovim/pull/1328)).
+- "이전 스타일"의 Vim 테스트 (`src / testdir / *. in`)는 루아 테스트로 변환되어야 한다 ([# 1286] (https://github.com/neovim/neovim/issues/1286)와 [# 1328 ](https://github.com/neovim/neovim/pull/1328)).
  [Checklist for migrating legacy tests][checklist]를 참조하십시오.
     - 그러나 "새로운 스타일"의 Vim 테스트 (`src / testdir / *. vim`)를 Lua로 변환하지 마십시오. 
 "새로운 스타일"의 Vim 테스트는 이전 테스트보다 빠르며, 변환은 시간과 노력을 필요로 합니다.
