@@ -148,7 +148,7 @@ to tui.c:terminfo_start.
 ### `tmux`에서`gdbserver` 사용하기
 
 위에서 언급 한 `gdbserver` 방법을 사용하여 디버깅 세션을 빨리 시작하려면 
-[Custom makefile] (Building-Neovim # custom-makefile)을 사용하십시오. 
+[Custom makefile](Building-Neovim # custom-makefile)을 사용하십시오. 
 이 예제는`make debug`를 입력 할 때 디버깅 세션을 생성합니다.
 
 ```make
@@ -183,7 +183,7 @@ br main
 
 Clang의 소독 프로그램 (Address Sanitizer : ASan, Undefined Behavior Sanitizer : UBSan, Memory Sanitizer : MSan, Thread Sanitizer : TSan) 중 하나를 사용하여 Neovim을 빌드하고 설치하면 오류가 발생하자마자 바로 잡을 수 있습니다. 
 Valgrind에서 프로그램을 실행하는 것보다 훨씬 빠르기 때문에 일일 편집기로 소독 프로그램을 사용하여 Neovim을 사용할 수 있습니다. 
-(ASan의 경우 2 배의 표준 감속이 권장되지는 않지만)(http : //clang.llvm. org / docs / AddressSanitizer.html)).
+(ASan의 경우 2 배의 표준 감속이 권장되지는 않지만)(http://clang.llvm.org/docs/AddressSanitizer.html)).
 Clang 3.4 이상 및 Unix 계열 환경에 접근 할 수 있다고 가정하면 다음 단계를 시작해야 합니다.
 
 - 소독 프로그램 활성화 (`ASAN_UBSAN`,`MSAN`,`TSAN`)로 Neovim 구축 :  
