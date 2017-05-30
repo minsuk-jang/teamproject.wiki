@@ -15,7 +15,7 @@ Tweekmonster 고맙습니다!
 ## 코드 linting
 
 `make lint'를 사용하여 로컬에서 linter를 실행할 수 있습니다. 
-linting 프로세스는 "https://raw.githubusercontent.com/neovim/doc/ghpages/reports/clint/errors.json"에서 마스터 linting 오류를 다운로드하고 로컬에서 감지 된 오류를 생략하여 관련 오류만 lint 지역을 변경시킵니다.
+linting 프로세스는 "https://raw.githubusercontent.com/neovim/doc/ghpages/reports/clint/errors.json" 에서 마스터 linting 오류를 다운로드하고 로컬에서 감지 된 오류를 생략하여 관련 오류만 lint 지역을 변경시킵니다.
 
 한 번에 하나 또는 몇 개의 파일로 작업한다면, 한 번에 하나의 C 파일을 lint 할 수 있습니다.
 
@@ -66,8 +66,7 @@ macOS에서 `nvim`이 충돌하면 Console.app에서 역추적을 볼 수 있습
 
     open -a Console
 
-[macOS에서 코어 덤프 사용](https://developer.apple.com/library/mac/technotes/tn2124/_index.html#
-//apple_ref/doc/uid/DTS10003391-CH1-SECCOREDUMPS)을 원할 수도 있습니다.
+[macOS에서 코어 덤프 사용](https://developer.apple.com/library/mac/technotes/tn2124/_index.html#//apple_ref/doc/uid/DTS10003391-CH1-SECCOREDUMPS)을 원할 수도 있습니다.
 `/ cores /`디렉토리가 존재해야 하고 쓰기 가능해야 합니다.
 
 ### `gdb '를 사용하여 기능 테스트 수행하기
