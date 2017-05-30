@@ -110,7 +110,7 @@ returns when leaving Insert mode.
 
 ## Options
 
-[options.c] (../blob/master/src/nvim/options.c)에는 options []과 같은 모든 옵션 이름 목록이 있습니다.
+[options.c](../blob/master/src/nvim/options.c)에는 options []과 같은 모든 옵션 이름 목록이 있습니다.
 
 # Code Overview (Visualization)
 
