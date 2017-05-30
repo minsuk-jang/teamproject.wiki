@@ -1,5 +1,5 @@
 _See ** [빠른 시작](#quickstart) ** 즉시 시작하십시오. 
-또한 [** Not Applicable ** patches](#적용 할 수없는 패치) 부분을 참고하십시오.
+또한 [** Not Applicable ** patches](##na-not-applicable-patches) 부분을 참고하십시오.
 
 Neovim은 Vim 7.4.160에서 유래했습니다. 중복 된 작업을 피하기 위해 관련 Vim 패치를 최신으로 유지합니다. 
 자세한 내용은 [# 438](https://github.com/neovim/neovim/issues/438)을 참조하십시오.
