@@ -2,7 +2,7 @@
 
 ---
 
-- [Quick start](#quick-start)
+- [Quick start](#빠른_시작)
 - [Running tests](#running-tests)
 - [Optimized builds](#optimized-builds)
 - [Debug builds](#debug-builds)
