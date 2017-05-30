@@ -3,7 +3,7 @@ _See ** [빠른 시작](#quickstart) ** 즉시 시작하십시오.
 
 Neovim은 Vim 7.4.160에서 유래했습니다. 중복 된 작업을 피하기 위해 관련 Vim 패치를 최신으로 유지합니다. 
 자세한 내용은 [# 438](https://github.com/neovim/neovim/issues/438)을 참조하십시오.
-Vim 패치의 상태를 보려면 [** vim patch report **](http://neovim.io/doc/reports/vimpatch/) 또는 [`vim-patch.sh`](https : //github.com/neovim/neovim/blob/master/scripts/vim-patch.sh)를 참조하십시오 :
+Vim 패치의 상태를 보려면 [** vim patch report **](http://neovim.io/doc/reports/vimpatch/) 또는 [`vim-patch.sh`](https ://github.com/neovim/neovim/blob/master/scripts/vim-patch.sh)를 참조하십시오 :
 
     ./scripts/vim-patch.sh -l
 
