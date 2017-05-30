@@ -1,4 +1,4 @@
-## tweekmonsters 플러그인으로 레벨 업 : [nvimdev.nvim] (https://github.com/tweekmonster/nvimdev.nvim)
+## tweekmonsters 플러그인으로 레벨 업 : [nvimdev.nvim](https://github.com/tweekmonster/nvimdev.nvim)
 - Neovim 코드베이스에서 작업하면서 Neama가 lua와 c로 작업하게하십시오.
 - 태그 및 cscope.out
 
@@ -6,12 +6,11 @@ Tweekmonster 고맙습니다!
 
 ## 코드 탐색
 
-- 찾아보기 ** [Neovim on SourceGraph] (https://sourcegraph.com/github.com/neovim/neovim) **
-- ** [universal-ctags] (https://github.com/universal ctags / ctags)를 설치하십시오.
+- 찾아보기 ** [Neovim on SourceGraph](https://sourcegraph.com/github.com/neovim/neovim) **
+- ** [universal-ctags](https://github.com/universal ctags / ctags)를 설치하십시오.
   ** "Exuberant ctags"(배포판이 제공하는 전형적인 `ctags`이진수)는 유지 보수가 되지 않아 Neovim 소스에서 
   많은 기능을 인식하지 못합니다.
-- `contrib` 폴더는 Neovim을 위한 [YouCompleteMe 설정] 
-  (https://github.com/neovim/neovim/tree/master/contrib/YouCompleteMe)을 포함하고 있습니다.
+- `contrib` 폴더는 Neovim을 위한 [YouCompleteMe 설정](https://github.com/neovim/neovim/tree/master/contrib/YouCompleteMe)을 포함하고 있습니다.
 
 ## 코드 linting
 
@@ -23,14 +22,14 @@ linting 프로세스는 "https://raw.githubusercontent.com/neovim/doc/ghpages/re
     make clint LINT_FILE="src/nvim/ops.c"
 
 한 번에 모든 파일을 linting 하는것보다 적은 시간이 걸립니다. 
-[nvimdev] (https://github.com/tweekmonster/nvimdev.nvim) 플러그인이 대신 할 수 있습니다. 
+[nvimdev](https://github.com/tweekmonster/nvimdev.nvim) 플러그인이 대신 할 수 있습니다. 
 테스트를 보완하기 위해서 `make testlint`를 사용하십시오.
 
-[Syntastic] [syntastic]을 사용하고 있다면 https://gist.github.com/gilligan/9326904를 사용하여 
+[Syntastic][syntastic]을 사용하고 있다면 https://gist.github.com/gilligan/9326904를 사용하여 
 C 파일에 대한 검사기로 `clint.py`를 추가 할 수 있습니다. 
 
 `clint.py`는 `PATH`에 있어야하고 `g : syntastic_c_checkers`를 수정해야 합니다. 그렇지 않으면 GCC 나 make가 기본값이 됩니다.
-자세한 내용은 [Syntastic 's documentation] [syntastic-docs]를 참조하십시오.
+자세한 내용은 [Syntastic 's documentation][syntastic-docs]를 참조하십시오.
 
 ## API 실험
 
@@ -42,7 +41,7 @@ https://github.com/splinterofchaos/neovim-cpp-client-experiment/blob/master/src/
 
 ### 역추적 (Linux)
 
-Core dump는 [우분투에서는 기본적으로 비활성화되어 있습니다] (http://stackoverflow.com/a/18368068/152142), CentOS 및 기타.
+Core dump는 [우분투에서는 기본적으로 비활성화되어 있습니다](http://stackoverflow.com/a/18368068/152142), CentOS 및 기타.
 
 Core dumping을 활성화 하려면 다음을 수행하십시오 :
 
@@ -67,7 +66,7 @@ macOS에서 `nvim`이 충돌하면 Console.app에서 역추적을 볼 수 있습
 
     open -a Console
 
-[macOS에서 코어 덤프 사용] (https://developer.apple.com/library/mac/technotes/tn2124/_index.html#
+[macOS에서 코어 덤프 사용](https://developer.apple.com/library/mac/technotes/tn2124/_index.html#
 //apple_ref/doc/uid/DTS10003391-CH1-SECCOREDUMPS)을 원할 수도 있습니다.
 `/ cores /`디렉토리가 존재해야 하고 쓰기 가능해야 합니다.
 
@@ -185,7 +184,7 @@ br main
 
 Clang의 소독 프로그램 (Address Sanitizer : ASan, Undefined Behavior Sanitizer : UBSan, Memory Sanitizer : MSan, Thread Sanitizer : TSan) 중 하나를 사용하여 Neovim을 빌드하고 설치하면 오류가 발생하자마자 바로 잡을 수 있습니다. 
 Valgrind에서 프로그램을 실행하는 것보다 훨씬 빠르기 때문에 일일 편집기로 소독 프로그램을 사용하여 Neovim을 사용할 수 있습니다. 
-(ASan의 경우 2 배의 표준 감속이 권장되지는 않지만) (http : //clang.llvm. org / docs / AddressSanitizer.html)).
+(ASan의 경우 2 배의 표준 감속이 권장되지는 않지만)(http : //clang.llvm. org / docs / AddressSanitizer.html)).
 Clang 3.4 이상 및 Unix 계열 환경에 접근 할 수 있다고 가정하면 다음 단계를 시작해야 합니다.
 
 - 소독 프로그램 활성화 (`ASAN_UBSAN`,`MSAN`,`TSAN`)로 Neovim 구축 :  
