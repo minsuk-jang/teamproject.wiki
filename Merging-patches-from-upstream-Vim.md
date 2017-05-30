@@ -7,7 +7,7 @@ Vim 패치의 상태를 보려면 [** vim patch report **](http://neovim.io/doc/
 
     ./scripts/vim-patch.sh -l
 
-관련된 모든 Vim 패치에 대해 누구나 [pull request](# pull-requests)를 환영합니다. 
+관련된 모든 Vim 패치에 대해 누구나 [pull request](#pull-requests)를 환영합니다. 
 그러나 일부 패치 유형은 ** 적용 할 수 없습니다 : **
 
 - ** 컴파일러 경고 수정 ** : Neovim은 전혀 경고하지 않기 위해서 노력하고 있으며 Vim과 매우 다른 빌드 시스템을 가지고 있습니다.
