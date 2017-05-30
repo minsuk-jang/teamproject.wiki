@@ -3,16 +3,16 @@
 ---
 
 - [Quick start](#빠른-시작)
-- [Running tests](#running-tests)
-- [Optimized builds](#optimized-builds)
-- [Debug builds](#debug-builds)
-- [Localization](#localization)
-- [Compiler options](#compiler-options)
-- [Xcode and MSVC project files](#xcode-and-msvc-project-files)
-- [Custom Makefile](#custom-makefile)
-- [Third-party dependencies](#third-party-dependencies)
-- [About CMake](#about-cmake)
-- [Build prerequisites](#build-prerequisites)
+- [Running tests](#테스트-실행-중)
+- [Optimized builds](#최적화-된-빌드)
+- [Debug builds](#빌드-디버그)
+- [Localization](#현지화)
+- [Compiler options](#컴파일러-옵션)
+- [Xcode and MSVC project files](#Xcode-및-MSVC-프로젝트-파일)
+- [Custom Makefile](#사용자 정의-Makefile)
+- [Third-party dependencies](#타사-종속성)
+- [About CMake](#CMake에-대하여)
+- [Build prerequisites](#필수-구성-요소-작성)
 
 ## 빠른 시작
 
