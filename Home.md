@@ -12,7 +12,7 @@
 
 ## 개발자
 
-- **[빌드](Building-Neovim)**
+- **[빌드](https://github.com/jms8732/teamproject/wiki/Building-Neovim)**
 - **[기여](https://github.com/jms8732/teamproject/blob/master/CONTRIBUTING.md)**
     - [단위 테스트](Unit-tests)
     - [Refactoring 가이드라인](https://github.com/jms8732/teamproject/wiki/Refactoring)
