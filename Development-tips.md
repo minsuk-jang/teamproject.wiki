@@ -7,7 +7,7 @@ Tweekmonster 고맙습니다!
 ## 코드 탐색
 
 - 찾아보기 ** [Neovim on SourceGraph](https://sourcegraph.com/github.com/neovim/neovim) **
-- ** [universal-ctags](https://github.com/universal ctags / ctags)를 설치하십시오.
+- ** [universal-ctags](https://github.com/universal-ctags/ctags)를 설치하십시오.
   ** "Exuberant ctags"(배포판이 제공하는 전형적인 `ctags`이진수)는 유지 보수가 되지 않아 Neovim 소스에서 
   많은 기능을 인식하지 못합니다.
 - `contrib` 폴더는 Neovim을 위한 [YouCompleteMe 설정](https://github.com/neovim/neovim/tree/master/contrib/YouCompleteMe)을 포함하고 있습니다.
