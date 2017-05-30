@@ -3,7 +3,7 @@
 ---
 
 - [Quick start](#빠른-시작)
-- [Running tests](#테스트-실행-중)
+- [Running tests](#테스트)
 - [Optimized builds](#최적화-된-빌드)
 - [Debug builds](#빌드-디버그)
 - [Localization](#현지화)
@@ -32,7 +32,7 @@
 
 이제 종속성을 확인 했으므로 아래에서 설명하는 다른 빌드 대상을 시도 할 수 있습니다.
 
-## 테스트 실행 중
+## 테스트
 
 모든 _non-legacy_ (unit + functional) 테스트를 실행하려면 다음을 수행하십시오 :
 
