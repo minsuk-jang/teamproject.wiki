@@ -145,7 +145,7 @@ echo '#include "./src/nvim/buffer.h"' | \
 
 ## Xcode 및 MSVC 프로젝트 파일
 
-CMake는 여러 개의 [프로젝트 파일 형식](http://www.cmake.org/cmake/help/v2.8.8/cmake.html#section_Generators)(으로 내보내는 `-G` 옵션을 가지고 있습니다.
+CMake는 여러 개의 [프로젝트 파일 형식](http://www.cmake.org/cmake/help/v2.8.8/cmake.html#section_Generators) 으로 내보내는 `-G` 옵션을 가지고 있습니다.
 (예 : Xcode 및 Visual Studio).
 
 예를 들어 Xcode의 정적 분석 GUI ([# 167](https://github.com/neovim/neovim/issues/167#issuecomment-36136018))를 사용하려면 Neovim makefile에서 Xcode 프로젝트 파일을 생성해야 합니다.
