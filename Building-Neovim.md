@@ -16,19 +16,19 @@
 
 ## 빠른 시작
 
-1. [빌드 전제 조건] (# 빌드 전제 조건)이 설치되어 있는지 확인하십시오.
-2. 복제 [`neovim / neovim`] (https://github.com/neovim/neovim).
+1. [빌드 전제 조건](# 빌드 전제 조건)이 설치되어 있는지 확인하십시오.
+2. 복제 [`neovim / neovim`](https://github.com/neovim/neovim).
     - ** stable release ** :`git checkout v0.2.0` (또는 가장 최근 태그)
 3. make를 실행하여 Neovim을 빌드하십시오. (BSD 시스템에서는`gmake` / GNU Make를 사용합니다.)
   - ** 사용자 정의 위치에 설치하려면 ** CMAKE_INSTALL_PREFIX를 설정하십시오 **. 
- [Neovim 설치하기] (https://github.com/neovim/neovim/wiki/Installing-Neovim#install-from-source)를 참조하십시오.
+ [Neovim 설치하기](https://github.com/neovim/neovim/wiki/Installing-Neovim#install-from-source)를 참조하십시오.
 
 기타 참고 사항 :
 
 - 타사 종속성 (libuv, LuaJIT 등)은 자동으로 `.deps /`로 다운로드 됩니다. 
-  문제가 있을 경우 [FAQ] (FAQ # 빌드 이슈)를 참조하십시오.
+  문제가 있을 경우 [FAQ](FAQ#빌드 이슈)를 참조하십시오.
 - 빌드하지 않고`Makefile`을 생성하려면 :`make cmake`
-- Neovim을 개발하려는 경우 빠른 빌드를 위해 [ninja] (https://ninja-build.org/)를 설치하십시오. 자동으로 사용됩니다.
+- Neovim을 개발하려는 경우 빠른 빌드를 위해 [ninja](https://ninja-build.org/)를 설치하십시오. 자동으로 사용됩니다.
 
 이제 종속성을 확인 했으므로 아래에서 설명하는 다른 빌드 대상을 시도 할 수 있습니다.
 
