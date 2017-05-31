@@ -172,7 +172,7 @@ Neovim은 [PLD Linux](https://github.com/pld-linux/neovim)에 있습니다.
 
 [SlackBuilds에 대한 네빌](http://slackbuilds.org/apps/neovim/)을 참조하십시오.
 
-파이썬 모듈을 설치하는 방법은 [`: help provider-python`]을 참조하십시오.
+파이썬 모듈을 설치하는 방법은 [`: help provider-python`].을 참조하십시오.
 
 ### Source Mage
 
