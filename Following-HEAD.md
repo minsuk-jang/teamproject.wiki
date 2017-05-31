@@ -178,7 +178,7 @@ tl;dr:
 
 ### 2015/10/17
 
-[``viminfo '][viminfo] 옵션은 이제 [``shada '`][shada]의 별명입니다. 
+[`'viminfo'`][viminfo] 옵션은 이제 [``shada '`][shada]의 별명입니다. 
 [``viminfo '`][viminfo]는 더 이상`n`을 포함 할 수 없으며 더 이상 Vim과 공유 될 수 없습니다.
 
 자세한 내용은 [# 3469][3469]을 (를) 참조하십시오.
