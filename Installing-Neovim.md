@@ -76,7 +76,8 @@ Neovim은 커뮤니티 저장소에서 설치할 수 있습니다.
 
     sudo pacman -S python2-neovim python-neovim
 
-루비 모듈 (현재 `neovim-git'에서만 지원됨)은 AUR에서 [`ruby-neovim`](https://aur.archlinux.org/packages/ruby-neovim)으로 구할 수 있습니다.
+루비 모듈 (현재 `neovim-git'에서만 지원됨)은 AUR에서 [`ruby-neovim`](https://aur.archlinux.org/packages/ruby-neovim).
+으로 구할 수 있습니다.
 
 ### CentOS 7 / RHEL 7
  
