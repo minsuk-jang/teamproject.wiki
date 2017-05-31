@@ -5,7 +5,7 @@
 
 # 패키지에서 설치
 
-패키지는 다음과 같습니다. ([소스에서 Neovim을 빌드 할 수도 있습니다](# install-from-source).)
+패키지는 다음과 같습니다. ([소스에서 Neovim을 빌드 할 수도 있습니다](#install-from-source).)
 
 ## Windows
 
