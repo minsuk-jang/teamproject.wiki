@@ -3,7 +3,7 @@
 - _Unit_ 테스트는 LuaJit [FFI](http://luajit.org/ext_ffi.html)에 의해 로드되고 호출되는 공유 라이브러리로 테스트를 컴파일하여 수행됩니다.
 - _Functional_테스트는 RPC에 의해 주도 되므로 LuaJit (Lua와 반대)을 필요로 하지 않습니다.
 
-Lua의 주요개념을[key concepts of Lua in 15 minutes](http://learnxinyminutes.com/docs/lua/)에서 배울 수 있습니다.
+Lua의 주요개념을 [key concepts of Lua in 15 minutes](http://learnxinyminutes.com/docs/lua/)에서 배울 수 있습니다.
 
 ## Running Tests
 
