@@ -16,7 +16,7 @@
 
 ## 빠른 시작
 
-1. [빌드 전제 조건](# 빌드 전제 조건)이 설치되어 있는지 확인하십시오.
+1. [빌드 전제 조건](#빌드 전제 조건)이 설치되어 있는지 확인하십시오.
 2. 복제 [`neovim / neovim`](https://github.com/neovim/neovim).
     - ** stable release ** :`git checkout v0.2.0` (또는 가장 최근 태그)
 3. make를 실행하여 Neovim을 빌드하십시오. (BSD 시스템에서는`gmake` / GNU Make를 사용합니다.)
