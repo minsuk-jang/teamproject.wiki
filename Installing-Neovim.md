@@ -76,8 +76,7 @@ Neovim은 커뮤니티 저장소에서 설치할 수 있습니다.
 
     sudo pacman -S python2-neovim python-neovim
 
-루비 모듈 (현재 `neovim-git'에서만 지원됨)은 AUR에서 [`ruby-neovim`](https://aur.archlinux.org/packages/ruby-neovim).
-으로 구할 수 있습니다.
+Ruby module은 (currently only supported in `neovim-git`) [`ruby-neovim`](https://aur.archlinux.org/packages/ruby-neovim)으로써 AUR에서 이용가능하다.
 
 ### CentOS 7 / RHEL 7
  
@@ -96,7 +95,8 @@ CRUX 포트는 Neovim의 다른 의존성을 위한 포트와 함께
 [`6c37 / neovim`](https://github.com/6c37/crux-ports)에서 사용할 수 있습니다.
 
 
-파이썬 모듈을 설치하는 방법은 [`: help provider-python`]을 참조하십시오.
+파이썬 모듈을 설치하는 방법은 [`:help provider-python`].
+을 참조하십시오.
 
 
 ### Debian
