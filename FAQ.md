@@ -222,7 +222,7 @@ locale | grep -E '(LANG|LC_CTYPE|LC_ALL)=(.*\.)?(UTF|utf)-?8'
 
 
 이것은`tmux` /`screen`에서 [일반적인 문제](https://www.google.com/?q=tmux%20vim%20escape%20delay)입니다.
-([tmux / # 131](https : // github.com/tmux/tmux/issues/131#issuecomment-145853211)). 
+([tmux/#131](https://github.com/tmux/tmux/issues/131#issuecomment-145853211)). 
 해당 타임아웃은 낮은 값 (10-20ms)으로 조정해야 합니다.
 
 `.tmux.conf`:
@@ -264,8 +264,8 @@ helptags 생성 실패 `Generate helptags failed '로 재설치가 실패한 경
 
 컴퓨터가 네트워크 프록시 뒤에 있고 이 오류가 표시되는 경우 :
 
-   오류 : 종속성 설치 실패 : https://rocks.moonscript.org/penlight-1.3.2-2.rockspec
-   파일 가져 오기 중 오류 발생 : 다운로드 실패 http://stevedonovan.github.io/files/penlight-1.3.2-core.zip
+   오류: 종속성 설치 실패: https://rocks.moonscript.org/penlight-1.3.2-2.rockspec
+   파일 가져 오기 중 오류 발생: 다운로드 실패 http://stevedonovan.github.io/files/penlight-1.3.2-core.zip
 
 이는 [`https_proxy` 환경 변수 (cURL의 경우)](http://curl.haxx.se/docs/manpage.html)를 설정하여 수정할 수 있습니다.
 
@@ -304,7 +304,7 @@ rocks_servers={
 }
 ```
 
-그 후에`make cmake '를 실행하십시오.
+그 후에 `make cmake '를 실행하십시오.
 
 위와 같이 실패하면 항상 다음 패키지를 수동으로 설치할 수 있습니다.
 
@@ -346,7 +346,7 @@ Vim에 대한 Lua 인터페이스와 달리, 이 새로운 구현은 구문 규�
 
 ** 업데이트 (2016) : ** [PR # 243](https://github.com/neovim/neovim/pull/243)은 VimL-to-Lua 번역기를 구현 합니다.
 그러나 [기술적인 관심](https://github.com/neovim/neovim/pull/243#issuecomment-153318119)에 의해 무기한 차단 됩니다.
-그 홍보물의 대부분은 재사용 될 것입니다. ([`typval_T` /`vim_to_object` refactor](https://github.com/neovim/neovim/pull/4607)와 [`eval. c 'refactor] (https://github.com/neovim/neovim/pull/5119)).
+그 홍보물의 대부분은 재사용 될 것입니다. ([`typval_T` /`vim_to_object` refactor](https://github.com/neovim/neovim/pull/4607)와 [`eval. c 'refactor](https://github.com/neovim/neovim/pull/5119)).
 
 ### 플러그인 작성자는 플러그인을 Vimscript에서 Lua로 이식 할 것을 권장합니까? 
 Vimscript를 무한정 지원할 계획입니까? ([# 1152](https://github.com/neovim/neovim/issues/1152))
