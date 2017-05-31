@@ -203,7 +203,7 @@ set -g default-terminal "screen-256color"
 set -g default-terminal "screen-256color-bce"
 ```
 
-GNU `screen`의 경우` configure your .screenrc(https://wiki.archlinux.org/index.php/GNU_Screen#Use_256_colors)를 설정하십시오 :
+GNU `screen`의 경우 [configure your '.screenrc'](https://wiki.archlinux.org/index.php/GNU_Screen#Use_256_colors) 를 설정하십시오 :
 
     term screen-256color
 
@@ -221,8 +221,8 @@ locale | grep -E '(LANG|LC_CTYPE|LC_ALL)=(.*\.)?(UTF|utf)-?8'
 ### tmux 또는 GNU 화면의 'ESC'가 지연됩니다.
 
 
-이것은`tmux` /`screen`에서 [일반적인 문제] (https://www.google.com/?q=tmux%20vim%20escape%20delay)입니다.
-([tmux / # 131 (https : // github.com/tmux/tmux/issues/131#issuecomment-145853211)). 
+이것은`tmux` /`screen`에서 [일반적인 문제](https://www.google.com/?q=tmux%20vim%20escape%20delay)입니다.
+([tmux / # 131](https : // github.com/tmux/tmux/issues/131#issuecomment-145853211)). 
 해당 타임아웃은 낮은 값 (10-20ms)으로 조정해야 합니다.
 
 `.tmux.conf`:
@@ -260,14 +260,14 @@ helptags 생성 실패 `Generate helptags failed '로 재설치가 실패한 경
 
 `make distclean && make '를 실행하여 실패한 빌드 환경을 배제하십시오.
 
-### 프록시 문제 [# 2482] (https://github.com/neovim/neovim/issues/2482)
+### 프록시 문제 [# 2482](https://github.com/neovim/neovim/issues/2482)
 
 컴퓨터가 네트워크 프록시 뒤에 있고 이 오류가 표시되는 경우 :
 
    오류 : 종속성 설치 실패 : https://rocks.moonscript.org/penlight-1.3.2-2.rockspec
    파일 가져 오기 중 오류 발생 : 다운로드 실패 http://stevedonovan.github.io/files/penlight-1.3.2-core.zip
 
-이는 [`https_proxy` 환경 변수 (cURL의 경우)] (http://curl.haxx.se/docs/manpage.html)를 설정하여 수정할 수 있습니다.
+이는 [`https_proxy` 환경 변수 (cURL의 경우)](http://curl.haxx.se/docs/manpage.html)를 설정하여 수정할 수 있습니다.
 
 ### `local.mk`의 설정이 적용되지 않습니다.
 
@@ -287,7 +287,7 @@ CMake 캐시는 설정을 빌드하기 때문에 `local.mk` 을 수정 한 후�
 
 ### Lua 패키지
 
-빌드 프로세스에 필요한 Lua 패키지는 [LuaRocks] (http://luarocks.org/)
+빌드 프로세스에 필요한 Lua 패키지는 [LuaRocks](http://luarocks.org/)
  (CMake가 자동으로 호출)에 의해 자동으로 설치 되어야 하지만 때로는 실패합니다. 
 일반적으로 이는 다음 중 하나를 의미합니다.
 
@@ -341,17 +341,17 @@ Vim에 대한 Lua 인터페이스와 달리, 이 새로운 구현은 구문 규�
 
 ### VimL을 직접 실행하는 대신 VimL을 Lua로 변환하는 것이 더 느리지는 않습니까?
 
-가장 빠른 스크립팅 런타임 ​​[LuaJIT] (http://luajit.org/)를 사용할 것입니다. 
+가장 빠른 스크립팅 런타임 ​​[LuaJIT](http://luajit.org/)를 사용할 것입니다. 
 추가 언어를 파싱하면 약간의 오버 헤드가 발생하지만 Vimscript가 너무 느리기 때문에 런타임 성능 향상과 비교할 때 중요하지 않습니다. 플러그인이 더 빨리 실행될 수도 있습니다.
 
-** 업데이트 (2016) : ** [PR # 243] (https://github.com/neovim/neovim/pull/243)은 VimL-to-Lua 번역기를 구현 합니다.
-그러나 [기술적 인 관심] (https://github.com/neovim/neovim/pull/243#issuecomment-153318119)에 의해 무기한 차단 됩니다.
-그 홍보물의 대부분은 재사용 될 것입니다. ([`typval_T` /`vim_to_object` refactor] (https://github.com/neovim/neovim/pull/4607)와 [`eval. c 'refactor] (https://github.com/neovim/neovim/pull/5119)).
+** 업데이트 (2016) : ** [PR # 243](https://github.com/neovim/neovim/pull/243)은 VimL-to-Lua 번역기를 구현 합니다.
+그러나 [기술적인 관심](https://github.com/neovim/neovim/pull/243#issuecomment-153318119)에 의해 무기한 차단 됩니다.
+그 홍보물의 대부분은 재사용 될 것입니다. ([`typval_T` /`vim_to_object` refactor](https://github.com/neovim/neovim/pull/4607)와 [`eval. c 'refactor] (https://github.com/neovim/neovim/pull/5119)).
 
 ### 플러그인 작성자는 플러그인을 Vimscript에서 Lua로 이식 할 것을 권장합니까? 
-Vimscript를 무한정 지원할 계획입니까? ([# 1152] (https://github.com/neovim/neovim/issues/1152))
+Vimscript를 무한정 지원할 계획입니까? ([# 1152](https://github.com/neovim/neovim/issues/1152))
 
-Google은 텍스트 편집 작업을 위한 가치있는 [DSL] (https://en.wikipedia.org/wiki/Domain-specific_language)인
+Google은 텍스트 편집 작업을 위한 가치있는 [DSL](https://en.wikipedia.org/wiki/Domain-specific_language)인
 Vimscript를 사용 중지 할 어떠한 이유도 기대하지 않습니다.
 
 Vimscript 호환성을 유지하는 것은 기존 Vim 플러그인의 대량 이송보다 비용이 적게 듭니다.
