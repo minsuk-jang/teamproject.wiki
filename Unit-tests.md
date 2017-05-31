@@ -19,8 +19,7 @@ Lua의 주요개념을 [key concepts of Lua in 15 minutes](http://learnxinyminut
 - 매크로 상수는 열거 형으로 작성해야 자동으로 테스트에서 참조할 수 있습니다.
 - Busted는 다양한 "output providers"를 지원합니다. The **[gtest](https://github.com/Olivine-Labs/busted/pull/394) output provider**는 테스트를 진단하는 데 유용 할 수있는 자세한 정보를 보여줍니다. Makefile을 수정하거나`make CMAKE_EXTRA_FLAGS = -DBUSTED_OUTPUT_TYPE = gtest`를 사용하여 컴파일하면 활성화됩니다.
 - **Use busted's `pending()` feature** to skip tests ([example](https://github.com/neovim/neovim/commit/5c1dc0fbe7388528875aff9d7b5055ad718014de#diff-bf80b24c724b0004e8418102f68b0679R18)). `if-else`로 테스트를 건너 뛰지 마십시오. 기능 테스트가 외부요인에(e.g. the existence of `md5sum` on `$PATH`) 의존하는 경우, 외부 요소가 없다면 `pending ()`을 통해 테스트를 건너 뜁니다. 이렇게하면 * total * 테스트 횟수 (성공 + 실패 + 오류 + 보류 중)가 모든 환경에서 동일하게 유지됩니다.
-    - *주의 : * `pending ()`은 인수가 빠져 있다면 _ 무시됩니다. [it ()`블록에 포함되어 있습니다](https://github.com/neovim/neovim/blob/d21690a66e7eb5ebef18046c7a79ef898966d786/test/ 기능적 / ex_cmds / grep_spec.lua # L11). 
-    - `pending ()`호출이 `it ()`([예제](https://github.com/neovim/neovim/commit/5c1dc0fbe7388528875aff9d7b5055ad718014de#diff-bf80b24c724b0004e8418102f68b0679R18)) 밖에 있다면 빈 함수 인수를 제공하십시오.
+    - *주의 : * `pending ()`은 인수가 빠져 있다면 _ 무시됩니다. [`it()` block에 포함되어 있습니다](https://github.com/neovim/neovim/blob/d21690a66e7eb5ebef18046c7a79ef898966d786/test/functional/ex_cmds/grep_spec.lua#L11)    - `pending ()`호출이 `it ()`([예제](https://github.com/neovim/neovim/commit/5c1dc0fbe7388528875aff9d7b5055ad718014de#diff-bf80b24c724b0004e8418102f68b0679R18)) 밖에 있다면 빈 함수 인수를 제공하십시오.
 - 출하 된 luacheck 프로그램 ([syntynastic에서 지원](https://github.com/scrooloose/syntastic/blob/d6b96c079be137c83009827b543a83aa113cc011/doc/syntastic-checkers.txt#L3546)을 사용하려면`make testlint '를 사용하십시오.
 
 ### 테스트가 진행되는 곳
