@@ -12,8 +12,8 @@
 Windows 용 Neovim 패키지에는 Neovim-Qt GUI가 포함되어 있습니다.
 
 1. 패키지를 선택하십시오 :
-    - ** 출시 (v0.2) : ** [nvim-win32.zip](https://github.com/neovim/neovim/releases/download/v0.2.0/nvim-win32.zip) 또는 [nvim-win64 .zip] (https://github.com/neovim/neovim/releases/download/v0.2.0/nvim-win64.zip)
-    -** 개발 (시험판) : ** [win32 빌드](https://ci.appveyor.com/api/projects/neovim/neovim/artifacts/build/Neovim.zip branch = master & job = Configuration % 3A % 20MINGW_32 ) 또는 [win64 빌드](https://ci.appveyor.com/api/projects/neovim/neovim/artifacts/build/Neovim.zip branch = master & job = Configuration % 3A % 20MINGW_64)
+    - ** 출시 (v0.2) : ** [nvim-win32.zip](https://github.com/neovim/neovim/releases/download/v0.2.0/nvim-win32.zip) 또는 [nvim-win64 .zip](https://github.com/neovim/neovim/releases/download/v0.2.0/nvim-win64.zip)
+    -** 개발 (시험판) : ** [win32 빌드](https://ci.appveyor.com/api/projects/neovim/neovim/artifacts/build/Neovim.zipbranch =master&job=Configuration%3A%20MINGW_32) 또는 [win64 빌드](https://ci.appveyor.com/api/projects/neovim/neovim/artifacts/build/Neovim.zipbranch=master&job=Configuration%3A%20MINGW_64)
 2. 패키지의 압축을 풉니다. 
    어느 위치에서도 문제가 없으며 관리자 권한이 필요하지 않습니다.
     -`$ VIMRUNTIME`은 자동적으로 해당 위치로 설정됩니다.
