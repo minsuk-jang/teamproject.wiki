@@ -69,15 +69,14 @@ Neovim은 커뮤니티 저장소에서 설치할 수 있습니다.
 
     sudo pacman -S neovim
 
-또는 Neovim은 [AUR](https : //wiki.archlinux.org / index.php / Arch_User_Repository)에서 
+또는 Neovim은 [AUR](https://wiki.archlinux.org/index.php/Arch_User_Repository)에서 
 사용할 수 있는 PKGBUILD [`neovim-git`](https://aur.archlinux.org/packages/neovim-git)를 사용하여 설치할 수도 있습니다. 
 
 파이썬 모듈은 커뮤니티 저장소에서 사용할 수 있습니다.
 
     sudo pacman -S python2-neovim python-neovim
 
-루비 모듈 (현재 `neovim-git'에서만 지원됨)은 AUR에서 
-[`ruby-neovim`](https://aur.archlinux.org/packages/ruby-neovim)으로 구할 수 있습니다.
+루비 모듈 (현재 `neovim-git'에서만 지원됨)은 AUR에서 [`ruby-neovim`](https://aur.archlinux.org/packages/ruby-neovim)으로 구할 수 있습니다.
 
 ### CentOS 7 / RHEL 7
  
