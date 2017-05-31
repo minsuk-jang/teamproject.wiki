@@ -172,7 +172,7 @@ Neovim은 [PLD Linux](https://github.com/pld-linux/neovim)에 있습니다.
 
 [SlackBuilds에 대한 네빌](http://slackbuilds.org/apps/neovim/)을 참조하십시오.
 
-파이썬 모듈을 설치하는 방법은 [`: help provider-python`].을 참조하십시오.
+파이썬 모듈을 설치하는 방법은 [`:help provider-python`]을 참조하십시오.
 
 ### Source Mage
 
@@ -223,7 +223,7 @@ Neovim은 "Personal Package Archive"(PPA)에 추가되었습니다.
     sudo apt-get install python3-setuptools
     sudo easy_install3 pip
 
-파이썬 모듈을 설치하는 방법은 [`: help provider-python`]를 참조하십시오.
+파이썬 모듈을 설치하는 방법은 [`:help provider-python`]를 참조하십시오.
 
 Neovim을 편집기 대안 중 일부 또는 전부 사용하려면 다음 명령을 사용하십시오.
 
@@ -248,8 +248,7 @@ Neovim은 xps 패키지 관리자를 사용하여 설치할 수 있습니다.
 
 ### FreeBSD
 
-Neovim은 [`pkg (8)`](https://www.freebsd.org/cgi/man.cgi?query=pkg&sektion=8
-&apropos=0&manpath=FreeBSD+10.2-RELEASE)를 사용하여 설치할 수 있습니다 :
+Neovim은 [`pkg (8)`](https://www.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&apropos=0&manpath=FreeBSD+10.2-RELEASE)를 사용하여 설치할 수 있습니다 :
 
     pkg install neovim
 
@@ -295,6 +294,6 @@ rm -r /usr/local/share/nvim/
 ---
 
 - 더 많은 옵션을 보려면 [Building Neovim](Building-Neovim)을 참조하십시오.
-- 일반적인 문제는 [FAQ] (FAQ)를 참조하십시오.
+- 일반적인 문제는 [FAQ](FAQ)를 참조하십시오.
 
 [`:help provider-python`]: https://neovim.io/doc/user/provider.html#provider-python
