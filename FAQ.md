@@ -1,5 +1,4 @@
-**Note:** `:CheckHealth` detects and resolves many of the problems in this FAQ. Try it!
-/주의: :'CheckHealth' 는 FAQ에서 많은 문제를 발견하고 해결합니다. 시도 해 보세요 !
+주의: :'CheckHealth' 는 FAQ에서 많은 문제를 발견하고 해결합니다. 시도 해 보세요 !
 ---
 
 ### Something broke after upgrading Neovim? //Neovim을 업그레이드 한 후 무언가가 고장났습니까?
