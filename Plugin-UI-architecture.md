@@ -13,7 +13,7 @@ Neovim은 외부 클라이언트에 GUI 구현을 위임함으로써 이를 방�
 **Neovim [* remote plugin *](`https://github.com/neovim/neovim/blob/master/runtime/doc/remote_plugin.txt#L7) (`rplugin`)은 `nvim`과 대화하는 프로그램입니다.
 원격 API ** (임의의 전송 메커니즘을 통해 도달 할 수 있습니다 : TCP 주소, 명명 된 파이프, stdin / stdout ...).
 
-파이썬 REPL과 [클라이언트 라이브러리](https://github.com/neovim/python-client)]를 사용하여 
+파이썬 REPL과 [client library](https://github.com/neovim/python-client)를 사용하여 
 대화식으로 현재 API를 테스트 할 수는 있지만 편집기를 확장하는 데는 그리 유용하지 않습니다. 
 일반적인 Neovim 플러그인은 다음의 의사 코드를 실행합니다 :
 
