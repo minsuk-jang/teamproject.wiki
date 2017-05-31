@@ -23,8 +23,7 @@ Windows 용 Neovim 패키지에는 Neovim-Qt GUI가 포함되어 있습니다.
 
 - bin 폴더 (예 :`C : \ Program Files \ nvim \ bin`)를 PATH에 추가하십시오.
     - 이렇게하면 어디에서나`nvim`과`nvim-qt`를 쉽게 실행할 수 있습니다.
-- `VCRUNTIME140.dll` 파일이 없으면 [Visual Studio 2015 C ++ redistributable]
- (https://support.microsoft.com/en-us/kb/2977003) (choose x86_64 or x86 depending on your system)을 설치하십시오.
+- `VCRUNTIME140.dll` 파일이 없으면 [Visual Studio 2015 C ++ redistributable](https://support.microsoft.com/en-us/kb/2977003) (choose x86_64 or x86 depending on your system)을 설치하십시오.
 - `: set spell`이 작동하지 않으면` C : / Users / foo / AppData / Local / nvim / site / spell` 폴더를 만듭니다.
   그런 다음 맞춤법 파일을 복사 할 수 있습니다 (영어의 경우,
   [here](https://github.com/vim/vim/blob/master/runtime/spell/en.utf-8.spl) 및
