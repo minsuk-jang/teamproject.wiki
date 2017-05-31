@@ -3,7 +3,7 @@
 "Cleanup" PR에는 변경 될 기능을 포함하는 단위 테스트가 포함되어야 합니다. 
 그러면 회귀, 향후 변경 및 Vim-patch 병합에 대해 더 확신 할 수 있습니다.
 
-예를 들어, [coveralls] (https://coveralls.io/builds/3555525/source?filename=src%2Fnvim%2Fbuffer.c)가 `build_stl_str_hl`이 우리의 테스트에서 다루지 않는 것을 보여 준다면 ` build_stl_str_hl`은 단위 테스트 범위를 포함해야합니다.
+예를 들어, [coveralls](https://coveralls.io/builds/3555525/source?filename=src%2Fnvim%2Fbuffer.c)가 `build_stl_str_hl`이 우리의 테스트에서 다루지 않는 것을 보여 준다면 ` build_stl_str_hl`은 단위 테스트 범위를 포함해야합니다.
 
 ## Frozen legacy 모듈
 
