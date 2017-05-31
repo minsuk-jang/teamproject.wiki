@@ -26,7 +26,7 @@
 기타 참고 사항 :
 
 - 타사 종속성 (libuv, LuaJIT 등)은 자동으로 `.deps /`로 다운로드 됩니다. 
-  문제가 있을 경우 [FAQ](FAQ#빌드 이슈)를 참조하십시오.
+  문제가 있을 경우 [FAQ](FAQ#빌드이슈)를 참조하십시오.
 - 빌드하지 않고`Makefile`을 생성하려면 :`make cmake`
 - Neovim을 개발하려는 경우 빠른 빌드를 위해 [ninja](https://ninja-build.org/)를 설치하십시오. 자동으로 사용됩니다.
 
@@ -76,7 +76,7 @@ _fu 만 실행하려면 * 특정 * 단위 테스트: nctional_ tests 를 실행�
 
 ### 기능 테스트
 
-`$ GDB`는 [gdbserver에서 테스트 실행] (https://github.com/neovim/neovim/pull/1527)으로 설정할 수 있습니다.
+`$ GDB`는 [gdbserver에서 테스트 실행](https://github.com/neovim/neovim/pull/1527)으로 설정할 수 있습니다.
 `$ VALGRIND`도 설정되면 gdbserver를 직접 시작하지 않고 valgrind에 --vgdb = yes 옵션을 추가합니다.
 
 ## 최적화 된 빌드
@@ -107,7 +107,7 @@ VERBOSE=1 DEBUG=1 make deps
 
 일반 빌드는`build / src / nvim / po`에`.mo` 파일을 만듭니다.
 
-*`msgfmt : command not found`가 표시되면 [`gettext`] (http://en.wikipedia.org/wiki/Gettext)를 설치해야 합니다. 
+*`msgfmt : command not found`가 표시되면 [`gettext`](http://en.wikipedia.org/wiki/Gettext)를 설치해야 합니다. 
 대부분의 시스템에서 이 패키지는 `gettext`라고 합니다.
 
 #### 현지화 확인
@@ -132,7 +132,7 @@ VERBOSE=1 DEBUG=1 make deps
 
 ## 컴파일러 옵션
 
-includes의 체인을 보려면 `-H` 옵션을 사용하십시오. ([# 918] (https://github.com/neovim/neovim/issues/918)).
+includes의 체인을 보려면 `-H` 옵션을 사용하십시오. ([# 918](https://github.com/neovim/neovim/issues/918)).
 
 ```
 echo '#include "./src/nvim/buffer.h"' | \
@@ -146,9 +146,9 @@ echo '#include "./src/nvim/buffer.h"' | \
 ## Xcode 및 MSVC 프로젝트 파일
 
 CMake는 여러 개의 [프로젝트 파일 형식]으로 내보내는 `-G` 옵션을 가지고 있습니다.
-(http://www.cmake.org/cmake/help/v2.8.8/cmake.html#section_Generators) (예 : Xcode 및 Visual Studio).
+(http://www.cmake.org/cmake/help/v2.8.8/cmake.html#section_Generators)(예 : Xcode 및 Visual Studio).
 
-예를 들어 Xcode의 정적 분석 GUI ([# 167] (https://github.com/neovim/neovim/issues/167#issuecomment-36136018))를 사용하려면 Neovim makefile에서 Xcode 프로젝트 파일을 생성해야 합니다.
+예를 들어 Xcode의 정적 분석 GUI ([# 167](https://github.com/neovim/neovim/issues/167#issuecomment-36136018))를 사용하려면 Neovim makefile에서 Xcode 프로젝트 파일을 생성해야 합니다.
 여기서 `neovim /`은 메인 `Makefile`을 포함하는 최상위 네오 빌 소스 코드 디렉토리입니다) :
 
     cmake -G Xcode neovim
@@ -173,7 +173,7 @@ rebuild:
 
 ## 타사 종속성
 
-[# 1588] (https://github.com/neovim/neovim/pull/1588)을 참조하십시오.
+[# 1588](https://github.com/neovim/neovim/pull/1588)을 참조하십시오.
 
 CMake를 사용하여 "bundled" 의존성을 빌드하려면 : 
 
@@ -209,7 +209,7 @@ make
 
 ## 필수 구성 요소 작성
 
-일반적인 요구 사항 ([# 1469] (https://github.com/neovim/neovim/issues/1469#issuecomment-63058312) 참조) :
+일반적인 요구 사항 ([# 1469](https://github.com/neovim/neovim/issues/1469#issuecomment-63058312) 참조) :
 - 최근 버전의 Clang 또는 GCC 버전 '4.4'이상
 - CMake 버전`2.8.7` 이상, TLS / SSL 지원으로 구축
 
@@ -264,7 +264,7 @@ export AUTOCONF_VERSION=2.69
 export AUTOMAKE_VERSION=1.15
 ```
 
-일부 제 3 자 구성 요소 [# 2445-comment] (https://github.com/neovim/neovim/issues/2445#issuecomment-108124236)로 인해 최상위 Makefile을 사용할 때 빌드가 실패하는 경우가 있습니다. 
+일부 제 3 자 구성 요소 [# 2445-comment](https://github.com/neovim/neovim/issues/2445#issuecomment-108124236)로 인해 최상위 Makefile을 사용할 때 빌드가 실패하는 경우가 있습니다. 
 다음 지침은 CMake를 사용합니다.
 
 ```
@@ -281,8 +281,8 @@ gmake
 
 #### macOS
 
-* [Xcode] (https://developer.apple.com/) 및 [Homebrew] (http://brew.sh) 
-  또는 [MacPorts] (http://www.macports.org)를 설치하십시오.
+* [Xcode](https://developer.apple.com/) 및 [Homebrew](http://brew.sh) 
+  또는 [MacPorts](http://www.macports.org)를 설치하십시오.
 * Xcode 명령 행 도구 설치 `xcode-select --install`
 * 다른 종속성 설치 :
 
