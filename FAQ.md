@@ -148,7 +148,7 @@ pip3 install --upgrade neovim
 ```
 
 - `nvim -u NORC`로 시도해보고 `init.vim`이 문제를 일으키지 않는지 확인하십시오. 
-  `E117 : Unknown function`을 얻으면, [Neovim은 런타임을 찾을 수 없습니다.] (# neovim-cant-find-its-runtime)를 의미합니다.
+  `E117 : Unknown function`을 얻으면, [Neovim은 런타임을 찾을 수 없습니다.](#neovim-cant-find-its-runtime)를 의미합니다.
 
 ### Neovim은 런타임을 찾을 수 없습니다.
 
@@ -166,8 +166,7 @@ Neovim의 런타임 (Vim과 반대)을 가리키는지 확인하십시오.
 ### `E518 : 알 수없는 옵션 : [option]`
 
 일부 오래된 / 불필요한 옵션이 Neovim에서 제거되었습니다. 
-전체 목록은 [`: help nvim-features-removed`]
-(http://neovim.io/doc/user/vim_diff.html#nvim-features-removed)를 참조하십시오.
+전체 목록은 [`: help nvim-features-removed`](http://neovim.io/doc/user/vim_diff.html#nvim-features-removed)를 참조하십시오.
 
 ### 네빌은 천천히 진행중입니다.
 
@@ -180,7 +179,7 @@ Build type: Release
 ```
 
 `Build type : Debug` 를보고 소스 에서 Neovim을 빌드하는 경우 
-[Building Neovim # optimized-builds] (Building-Neovim # optimized-builds)를 참조하십시오. <br/>
+[Building Neovim # optimized-builds](Building-Neovim#optimized-builds)를 참조하십시오. <br/>
 타사 패키지를 사용하는 경우 유지 보수 담당자에게 알려주십시오.
 
 ### 색상이 올바르게 표시되지 않습니다.
@@ -204,7 +203,7 @@ set -g default-terminal "screen-256color"
 set -g default-terminal "screen-256color-bce"
 ```
 
-GNU `screen`의 경우` `.screenrc` (https://wiki.archlinux.org/index.php/GNU_Screen#Use_256_colors)를 설정하십시오 :
+GNU `screen`의 경우` configure your .screenrc(https://wiki.archlinux.org/index.php/GNU_Screen#Use_256_colors)를 설정하십시오 :
 
     term screen-256color
 
