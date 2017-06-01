@@ -52,8 +52,7 @@ unsigned 정수가 overflows되면 0으로 되돌립니다.
 다른 unsigned 타입 대신에 루프 카운터로 사용하는 것이 더 안전합니다.
 **. 숙련 된 프로그래머라도 일부 경우 underflow가 발생하지 않는 unsigned 코드를 작성하는 것을 피하기가 어렵습니다. 
 그래서 ** 문제 ** : 올바른 서명 된 코드를 작성하는 것이 더 쉽지만 'size_t'와 비교할 때 casts를 사용해야 합니다.
-('sizeof`,`strlen` 등의 반환 유형이므로 자주 발생합니다). 
- casts는 추악하기 때문에 가능하면 피해야 합니다. 
+(`sizeof`, `strlen` 등의 반환 유형이므로 자주 발생합니다). casts는 추악하기 때문에 가능하면 피해야 합니다. 
 그러나 우리는 어디에서나 그것들을 피할 수는 없습니다. 
 가끔 trade-off가 이루어져야 합니다. 예제는 [이전 `-Wconversion` PRs](https://github.com/neovim/neovim/pulls?q=is%3Apr+is%3Aclosed+wconversion)를 참조하십시오.
 
