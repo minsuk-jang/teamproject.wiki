@@ -70,7 +70,7 @@ unsigned 정수가 overflows되면 0으로 되돌립니다.
 `char`,`short`,`int`,`long` 외에도 `(u) intX_t`와 친구들을 사용해야 할까요? ...
 
 - `size_t`: ...
-- `rsize_t` :이 형식은 C11 표준에서 새로 추가 되었기 때문에 사용할 수 없지만 [그 뒤에있는 추론과 사용법은 흥미롭습니다.](http://www.drdobbs.com/cpp/the-safe -c-library / 214502214)  `rsize_t` 타입의 변수가 가질 수 있는 실제 최대값은 `RSIZE_MAX '대신 ** less ** 입니다. 
+- `rsize_t` :이 형식은 C11 표준에서 새로 추가 되었기 때문에 사용할 수 없지만 [그 뒤에있는 추론과 사용법은 흥미롭습니다.](http://www.drdobbs.com/cpp/the-safe-c-library/214502214)  `rsize_t` 타입의 변수가 가질 수 있는 실제 최대값은 `RSIZE_MAX` 대신 ** less ** 입니다. 
 즉, 작업을 계속하기 전에 `val <= RSIZE_MAX`인지 확인하고 유용하게 사용할 수 있습니다. 
 첫번째 유용한 속성은 :`RSIZE_MAX`에 대한 값은 대개 너무 커서 어쨌든 유용하지 않습니다.
  `rsize_t`가 64 비트라면 누가 막대한 양의 메모리를 할당하려고 합니까? 논란의 여지는 있지만 작업 수행을 거부하는 것이 좋습니다.
