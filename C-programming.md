@@ -45,9 +45,9 @@ unsigned 정수가 overflows되면 0으로 되돌립니다.
 
 따라서 unsigned 산술은 over 및 underflow를 정의했으므로 우수하다고 판단 됩니다. 그러나 그것은 항상 사실이 아닙니다.
  많은 언어 (예 : Java)가 unsigned 유형을 노출시키지 않는 데는 좋은 이유가 있습니다. 
-오류를 발견하기가 어려울 수 있습니다. 흐름의 가장 일반적인 형태는 ** unsigned 산술 **에서의 underflow입니다. 
+오류를 발견하기가 어려울 수 있습니다. `*`흐름의 가장 일반적인 형태는 **unsigned 산술에서의 underflow**입니다. 
 `unsigned int num = 0;'에서 1을 뺀 것은 `UINT_MAX`로 감싸줍니다. 
-[이것은 생각하는 것보다 훨씬 더 일반적입니다.](http://www.soundsoftware.ac.uk/c-pitfall-unsigned). 
+[This is much more common than one would think](http://www.soundsoftware.ac.uk/c-pitfall-unsigned). 
 이런 이유만으로도 보통 `int`를 `uint32_t` /`size_t` / ... 또는 
 다른 unsigned 타입 대신에 루프 카운터로 사용하는 것이 더 안전합니다.
 **. 숙련 된 프로그래머라도 일부 경우 underflow가 발생하지 않는 unsigned 코드를 작성하는 것을 피하기가 어렵습니다. 
