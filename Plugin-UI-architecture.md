@@ -27,33 +27,32 @@ while true
 차이점은 Neovim이 이벤트를 다른 프로세스로 전파하고 비동기 적으로 명령을 수신 할 수 있다는 점입니다. 
 그러면 플러그인에 대한 흥미로운 가능성이 열립니다.
 
-- They can be written in any programming language.
-    - Modern GUIs written in high-level languages that integrate better
-      with the operating system (e.g., C#/WPF on Windows or Ruby/Cocoa on OS X).
-- They are sandboxed so there's less chance of the editor (server) crashing due to bugs.
-- They can perform background work without blocking the editor
-- They can emit **custom events** that may be handled directly by
-  GUIs (enables implementation of advanced features such as Sublime's minimap).
-- Multiple remote GUIs can attach/detach to share editing sessions.
-- Simplified headless testing.
-- Embedding the editor into other programs. In fact, a GUI can be seen as a
-  program that embeds neovim.
+- 그들은 어떤 프로그래밍 언어로도 작성 될 수 있습니다.
+    - 운영 체제와 더 잘 통합되는 고급 언어로 작성된 최신 GUI 
+      (예 : Windows의 C # / WPF 또는 OS X의 Ruby / Cocoa).
+- 버그가 있어 편집기(서버)가 충돌 할 가능성이 적어 보안 처리됩니다.
+- 편집기를 차단하지 않고 배경 작업을 수행 할 수 있습니다.
+- GUI로 직접 처리 할 수있는 ** 맞춤 이벤트 **를 내보낼 수 있습니다. 
+  (Sublime의 minimap과 같은 고급 기능 구현 가능)
+- 여러 원격 GUI를 연결 / 분리하여 편집 세션을 공유 할 수 있습니다.
+- headless 테스트 간소화.
+- 편집기를 다른 프로그램에 포함하기. 
+  사실, GUI는 네비게이션을 내장한 프로그램으로 볼 수 있습니다.
 
-#### UI programs
+#### UI 프로그램
 
-UIs are plugins that work as a bridge between the user and the editor. 
-Here's pseudo-code of a UI program:
+UI는 사용자와 편집기 사이의 다리 역할을 하는 플러그인입니다.
+다음은 UI 프로그램의 의사 코드입니다.
 
 ```
 while true
     handle(next_vim_or_user_event())
 ```
 
-It's almost the same as a non-UI plugin, except they must also listen
-for user events (keypresses, mouse clicks, etc) and translate these to the
-connected Neovim instance, which then emits *redraw* events back to the user.
+사용자 이벤트 (키 누름, 마우스 클릭 등)를 청취하고, 이를 연결된 Neovim 장치로 변환 한 다음 
+사용자에게 * 다시 그리기 * 이벤트를 반환해야 한다는 점을 제외하고는 UI가 아닌 플러그인과 거의 동일합니다.
 
-Here's a sample process tree:
+다음은 샘플 process tree입니다.
 
 ```
 Neovim ------> GUI 1 (attach/detach to running instance)
@@ -67,16 +66,16 @@ Neovim ------> GUI 1 (attach/detach to running instance)
    `--> Plugin 3
 ```
 
-Here's an outline of the `nvim` startup process:
+다음은 `nvim` 시작 프로세스의 개요입니다 :
 
-1. start listening on a socket or TCP address (random unless overridden)
-    - UI may be specified as a command-line argument to `nvim` 
-2. read `~/.config/nvim/init.vim`
-    - discover plugins (which may include UI)
-3. start the UI program, passing the listen address.
-4. open two-way communication channels with all plugins
+1. 소켓 또는 TCP 주소에서 수신 대기 (무시하지 않는 한 무작위)
+    - UI는 `nvim`에 대한 명령 행 인자로 지정 될 수 있습니다.
+2. `~ / .config / nvim / init.vim`을 읽으십시오.
+    - 플러그인 발견 (UI 포함)
+3. 청취 주소를 전달하여 UI 프로그램을 시작하십시오.
+4. 모든 플러그인으로 양방향 의사 소통 채널을 엽니다.
 
-Here's a hypothetical GUI session:
+다음은 가상 GUI 부분입니다.
 
 ```js
 gui -> vim: {"id": 1, "method": "initClient", 
