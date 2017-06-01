@@ -64,8 +64,8 @@ neovim의 코드베이스를 향상시키는 동안 우리를 안내 할 수 있
  * **추출 기능**: ~~복잡한 표현이나 문장 목록을 함수 호출로 바꿉니다.
         [Fowler 99]에서 지적했듯이 이것은 매우 일반적인 변형입니다. 함수가 너무 길거나 복잡해지면 작은 조각으로 나누고 
         각 조각을 함수로 바꾸고 더 짧은 함수를 함수 호출로 대체하는 것이 좋습니다.
-        추출 된 코드가 스캔되고 원본 함수의 지역 변수에 대한 각 참조에 대해 매개 변수가 추출 된 함수에 추가됩니다.
-        ~~ I (@philix)는 더 이상 좋은 refactoring 패턴으로 함수 추출을 권장하지 않습니다. 
+        추출 된 코드가 스캔되고 원본 함수의 지역 변수에 대한 각 참조에 대해 매개 변수가 추출 된 함수에 추가됩니다.~~
+         I (@philix)는 더 이상 좋은 refactoring 패턴으로 함수 추출을 권장하지 않습니다. 
         나는 (1) 새로운 함수가 순수(https://en.wikipedia.org/wiki/Pure_function) 이거나 
         (2) 이미 재사용의 구체적인 경우가있을 때만 함수를 추출해야한다고 생각합니다. 
         John Carmack이 [John Carmack in Inlined Code](http://number-none.com/blow/blog/programming/2014/09/26/carmack-on-inlined-code.html)에서 이 주제에 대해 설명합니다.
