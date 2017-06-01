@@ -7,7 +7,7 @@
 ## 사용자
 
 - **[설치](Installing-Neovim)**
-- [following head](Following-HEAD)
+- [Following HEAD](Following-HEAD)
 - [기록](http://neovim.io/doc/)
 
 ## 개발자
