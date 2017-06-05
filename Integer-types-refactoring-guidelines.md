@@ -59,25 +59,35 @@ bool msgpack_rpc_integer_result(uint32_t result,
                                 msgpack_packer *res);
 ```
 
-- For functions part of a public API, native types are preferred. For example, in a hypothetical `libneovim.h`:
+- 공용 API의 함수 부분에는 기본 유형이 선호됩니다. 예를 들어, 가상의 `libneovim.h`에서 :
 
   ```c
 int neovim_get_current_buffer(void);
 ```
 
-### Type cascading
-Once you have some input variable you have to deal with (be it a struct field, a function parameter, or even a global), the issue arises whether to cascade that type in code dealing with it, or using a wider type if considered better for some reason. Typical example is, once you have a fixed-width struct field, code dealing with it (function variables/parameters) should also use fixed-width types, or could types we widened to some other enclosing type? In principle, we say:
-- If access to input variable is read-only, then it's safe to use wider types if some other reason makes them preferable, as you will be only upcasting the value.
-- If access to input variable can be read/write, then intermediate variables/params should try to maintain input variable's type as much as possible. If not, you will end up with a downcast somewhere that will require an assert/some other kind of guard/error handling.
+### 계단식 유형
+구조체 필드, 함수 매개 변수 또는 전역 변수가 될 수 있는 입력 변수가 있으면 해당 유형을 다루는 코드에서 
+해당 유형을 계단식으로 배열할지 또는 보다 잘 간주하면 더 넓은 유형을 사용할지 결정해야 합니다 
+ 전형적인 예를 들자면, 일단 고정 너비의 구조체 필드가 ​​있다면, 그것을 다루는 코드 (함수 변수 / 매개 변수)는 고정 폭 타입을 사용해야 하며, 다른 유형으로 넓혀야 할 수도 있습니다. 원칙은 다음과 같습니다.
+- 입력 변수에 대한 액세스가 읽기 전용인 경우 값을 상향 조정 하기만 하면 
+  다른 이유로 더 선호하는 경우 더 넓은 유형을 사용하는 것이 안전합니다.
+- 입력 변수에 대한 액세스가 읽기/쓰기가 가능한 경우 중간 변수/
+  매개 변수는 가능한 한 입력 변수의 유형을 유지하려고 시도해야 합니다.
 
 ### Loops
-We find [this](http://gustedt.wordpress.com/2013/07/15/a-praise-of-size_t-and-other-unsigned-types/) pretty convincing, taking great care not to incurr in errors described [here](http://www.eschertech.com/articles/items/art100407.html). From that, we conclude:
+우리는 [this](http://gustedt.wordpress.com/2013/07/15/a-praise-of-size_t-and-other-unsigned-types/)가 오류가 발생하지 않도록 세심한 주의를 기울이고 있음을 알게 되었습니다. [here](http://www.eschertech.com/articles/items/art100407.html)에 설명되어 있습니다.
+ 그로부터 결론을 내릴 수 있습니다.
 
-In loops, we have a *counter* variable and a *limit* expression (*condition* being a comparison between *counter* and *limit*). Issues can arise mainly because of implicit conversions in *limit* expression, as well as mixing different-signedness types in *condition* (i.e., when *counter* and *limit* have types of different signedness). To avoid/reduce implicit conversion and type-signedness-mixing problems:
+루프에는 *counter* 변수와 *limit* 표현이 있습니다 (*조건*은 *counter*와 *limit*의 비교 입니다.)
+ *condition* (즉, *counter* 및 *limit*이 다른 부호의 유형을 가질 때)에서 다른 부호 유형을 혼합할 뿐만 아니라 *limit* 표현의 암시적 변환으로 인해 주로 문제가 발생할 수 있습니다.
+ 암시적 변환 및 type-signedness-mixing 문제를 방지하고 감소시키기 위해서는 다음을 수행하십시오.  
 
-- If possible, try to avoid different-signedness types in variables within *limit* expression (many errors are because implicit conversion from signed type to unsigned one).
-- In principle, *limit* expression's type determines *counter*'s type. If *limit* expression is `size_t`, so is counter. If *limit* expression is `ssize`, so is counter. And so on.
-- If resulting type of *counter* and *limit* is unsigned:
-    * Check *limit* expression  for frontier values (e.g., when size is zero).
-    * Avoid *condition* using substractions (unless guarded so that it can be proved for result to always be positive). Prefer equivalent condition using additions on the other side.
-- As an optimization, you could use plain `int` instead of `ssize`, or `unsigned int` instead of `size_t`, but only if you are sure that those types will be enough always. Please try not to impose arbitrary/unneeded limits.
+- 가능한 경우 *condition* 표현식 내의 변수에서 다른 서명 유형을 피하십시오 (많은 오류는 부호 유형에서 부호없는 유형으로 암시적으로 변환되기 때문에 발생합니다).
+- 원칙적으로, *limit* expression의 타입은 *counter*의 타입을 결정합니다. 
+   *limit* 표현식이 `size_t`인 경우 counter도 마찬가지입니다. 
+   *limit* 표현식이 `ssize`인 경우 counter도 마찬가지입니다. 등등.
+- *counter* 및 *limit*의 결과 유형이 부호가 없는 경우 :
+    * 한계 값에 대한 *limit* 표현식을 확인하십시오 (예 : 크기가 0 인 경우).
+    * (조건이 항상 양수가 될 수 있음을 증명할 수 없도록 하지 않는 한) substraction을 사용하여 *condition*을 피하십시오.
+- 최적화로 `ssize` 대신 `int`를 사용하거나 `size_t` 대신 `unsigned int`를 사용할 수 있습니다. 
+단, 이러한 유형이 항상 충분할 것이라는 확신이 있어야만 최적화 할 수 있습니다. 임의/불필요한 제한을 두지 마십시오.
