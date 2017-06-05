@@ -1,32 +1,44 @@
-##### Contributing to this list:
+##### 이 목록에 기여 : 
 * [Ideas page Manual](http://write.flossmanuals.net/gsoc-mentoring/making-your-ideas-page/)
 * [Example](https://github.com/nim-lang/Nim/wiki/GSoC-2016-Ideas)
 
-# Introduction
-Below is a list of project ideas for [GSoC 2018](https://developers.google.com/open-source/gsoc/). These projects may require familiarity with C, Makefiles, Python, Lua or vimscript.
+# 소개
+다음은 [GSoC 2018](https://developers.google.com/open-source/gsoc/)에 대한 프로젝트 아이디어 목록입니다.
+ 이 프로젝트들은 C, Makefiles, Python, Lua 또는 vimscript에 익숙해야 할 수도 있습니다.
 
-[Neovim](https://neovim.io/) is an extension of Vim. The [vision](https://neovim.io/charter/) of Neovim goes into the Projects goals and non-goals. One of the goals is to build a project that encourages "hacking" and collaboration. Effort is put into removing barriers for contributors and improving documentation. The wiki has sections on developing and contributing to help you get started working with Neovim.
+[Neovim](https://neovim.io/)은 Vim을 확장 한 것입니다.
+Neovim의 [vision](https://neovim.io/charter/)은 Projects 목표와 Non-goals에 포함됩니다.
+목표 중 하나는 "해킹"과 협업을 조장하는 프로젝트를 구축하는 것입니다.
+기여자의 장벽을 제거하고 문서를 개선하려는 노력이 필요합니다.
+위키에는 Neovim 작업을 시작하는 데 도움이 되는 개발 및 공헌에 관한 부분이 있습니다.
 
-The Neovim source has roots going back to 1987 which means many libraries such as [libuv](https://github.com/libuv/libuv) were not around at that time. The code base can be made easier to maintain and understand by using these libraries. Project ideas that involve working heavily with internals will in general be more difficult than project ideas that "simply" add new features. However working with older/complex parts of the code base can also provide valuable learning feedback for writing simpler and more maintainable code. There is a large range of skills that can be learned and working with the team to find a project that will help you the most is in your benefit.
+Neovim 소스는 1987 년으로 거슬러 올라갑니다. 
+즉, 그 당시에는 [libuv](https://github.com/libuv/libuv)와 같은 라이브러리가 없었습니다.
+이러한 라이브러리를 사용하면 코드 기반을 유지하고 이해하기가 더 쉬워집니다.
+내부적으로 많이 사용하는 프로젝트 아이디어는 일반적으로 새로운 기능을 단순히 추가하는 프로젝트 아이디어보다 어려울 것입니다.
+ 그러나 코드 기반의 더 오래되고 복잡한 부분을 다루는 것은 더 간단하고 유지 보수가 쉬운 코드를 작성하는 데 중요한 학습 피드백을 제공 할 수 있습니다.
+ 배울 수 있고 팀과 협력하여 가장 많은 도움을 받을 수있는 프로젝트를 찾을 수있는 광범위한 기술이 있습니다.
 
-We encourage you to join the #neovim IRC or [gitter channel](https://gitter.im/neovim/neovim) to discuss these projects with the community and our mentors. Because communication is a big part of open source development you are expected to get in touch with us before making your application.
+#neovim IRC 또는 [gitter channel](https://gitter.im/neovim/neovim)에 가입하여 이 프로젝트를 지역 사회 및 멘토와 논의 할 것을 권장합니다.
+ 통신은 오픈 소스 개발의 중요한 부분이므로 응용 프로그램을 만들기 전에 연락을 해야 하기 때문입니다.
 
-The following list of projects are just some ideas. We are happy to hear any suggestions that you may have.
+다음 프로젝트 목록은 몇 가지 아이디어 일 뿐입니다. 우리는 귀하가 가질 수 있는 제안을 기쁜 마음으로 듣습니다.
 
-## Tips 
 
-- Anywhere a Vim concept (such as "textlock") is mentioned, you can find what it means by using the ":help" command from within neovim (`:help textlock`).
-- Ask questions and post your partial work frequently (say, once every day or 2, if possible). It's OK if work is messy; just put "[WIP]" in the pull request (PR) title.
-- Take advantage of the continuous integration (CI) systems which automatically run against your pull
-requests. When you send work to a PR,  the full test-suite runs on the PR while you continue to work locally.
-- The [wiki](https://github.com/neovim/neovim/wiki) contains up-to-date documentation on building, debugging, and development tips.
-- Only a text editor, cmake, and a compiler are needed to develop Neovim. [ctags](https://github.com/universal-ctags/ctags) is very helpful also.
-- The [contributing guidelines](https://github.com/neovim/neovim/blob/master/CONTRIBUTING.md) are intended to be
-helpful, not rigid.
+## 팁
+
+- Vim 개념 (예 : "textlock")이 언급 된 곳이면 neovim (`: help textlock`) 내에서 ": help" 명령을 사용하여 의미를 알 수 있습니다.
+- 질문을하고 부분 업무를 자주 게시하십시오 (가능한 한 매일 또는 2 번). 일이 지저분해도 괜찮습니다. 
+  그냥 "[WIP]"를 pull 요청 (PR) 제목에 넣으십시오.
+- 풀 요청에 대해 자동으로 실행되는 CI(Continuous Integration) 시스템을 활용하십시오.
+  PR에 작업을 보내면 계속해서 로컬에서 작업하는 동안 전체 테스트 스위트가 PR에서 실행됩니다.
+- [wiki] (https://github.com/neovim/neovim/wiki)에는 빌드, 디버깅 및 개발 팁에 대한 최신 문서가 포함되어 있습니다.
+- Neovim을 개발하려면 텍스트 편집기, cmake 및 컴파일러만 필요합니다. [ctags](https://github.com/universal-ctags/ctags)도 매우 유용합니다.
+- [contributing guidelines](https://github.com/neovim/neovim/blob/master/CONTRIBUTING.md)도 도움이 됩니다.
 
 # Projects
 
-## Table of Contents
+## 목차
   * [Refactoring](#refactoring)
       * [External UI API](#improve-external-ui-api) 
 
@@ -43,49 +55,53 @@ helpful, not rigid.
 
 ## Refactoring
 ___
-#### Improve External UI API
+#### 외부 UI API 개선
 
-**Desirable Skills:**
-C language
+**바람직한 기술 : **
+C 언어
 
-**Description:**
-Neovim can be embedded via it's [msgpack rpc api](https://neovim.io/doc/user/msgpack_rpc.html). There are [projects](https://github.com/neovim/neovim/wiki/Related-projects) doing this for many languages already. The client holds an internal representation of the user interface which it updates following the api. Clients in higher level languages can/are currently apply optimizations to improve the performance. The main performance bottle neck for such languages is scrolling which requires many value lookups per second which is hampered by [boxed values](http://stackoverflow.com/questions/13055/what-is-boxing-and-unboxing-and-what-are-the-trade-offs).
+**기술 : **
+Neovim은 [msgpack rpc api](https://neovim.io/doc/user/msgpack_rpc.html)를 통해 포함 될 수 있습니다.
+ 이미 많은 언어에서이 작업을 수행하고있는 [project](https://github.com/neovim/neovim/wiki/Related-projects)가 있습니다. 클라이언트는 API 다음에 업데이트 하는 사용자 인터페이스의 내부 표현을 보유합니다.
+ 고급 언어의 클라이언트는 현재 성능을 향상시키기 위해 최적화를 적용 할 수 있습니다.
+ 이러한 언어의 주요 성능 bottle neck은 [boxed values](http://stackoverflow.com/questions/13055/what-is-boxing-and-unboxing-and-html)에 의해 방해받는 초당 많은 값 조회가 필요한 스크롤링이며 [boxed values](http://stackoverflow.com/questions/13055/what-is-boxing-and-unboxing-and-what-are-the-trade-offs)에 의해 방해받을 수 있습니다.
 
-There are various ways the api could be improved:
-  * Optimize screen drawing instructions in `screen.c`
-  * A SDK for developing frontend gui's
-  * Api taking future [improvements](https://github.com/neovim/neovim/pull/5686) into account
+API를 개선 할 수있는 다양한 방법이 있습니다.
+  * `screen.c`에서 화면 그리기 명령을 최적화하십시오.
+  * frontend gui's 개발을 위한 SDK
+  * Api가 미래의 [improvements](https://github.com/neovim/neovim/pull/5686)을 고려
 
-**Expected Result:**
-Interfaces implemented with the external api are faster and easier to implement
+**예상 결과 : **
+외부 API로 구현 된 인터페이스는 더 빠르고 구현하기 쉽습니다.
 
-**Difficulty:** ...
+**어려움 : ** ...
 Medium to Hard
 
-**Mentor:** Justin M Keyes ([@justinmk](http://github.com/justinmk))
+** 멘토 : ** Justin M Keyes ([@justinmk](http://github.com/justinmk))
 
-## New Features
+## 새로운 기능
 ___
-#### "multiprocessing" feature
+#### "멀티 프로세싱" 기능
 
-**Desirable Skills:**
-Experience with concurrency type problems and networking
+**바람직한 기술 : **
+동시성 유형 문제 및 네트워킹 경험
 
-**Description:**
+**기술 : **
 
-p2p architecture for data sharing between multiple nvim instances. Similar to the "multiprocessing" module of python, the idea is to to offload Nvim computations (VimL and/or Lua) to child Nvim processes.
+여러 nvim 장치간의 데이터 공유를 위한 p2p 기술.
+파이썬의 "멀티 프로세싱" 모듈과 비슷하게, 아이디어는 Nvim 계산 (VimL 및 / 또는 Lua)을 하위 Nvim 프로세스로 offload하는 것입니다.
 
-**Difficulty:** Medium to Hard
+**어려움 : ** 
+Medium to Hard
 
-**Mentor:** Justin M Keyes ([@justinmk](http://github.com/justinmk))
+** 멘토 : ** Justin M Keyes ([@justinmk](http://github.com/justinmk))
 ___
-#### if_perl compatibility layer
+#### if_perl 호환성 layer
 
-**Desirable Skills:**
+**바람직한 기술 : **
 any(lua, perl, python)
 
-**Description:**
-
+**기술 : **
 Implement Vim's legacy perl API. See the [ruby layer](https://github.com/alexgenco/neovim-ruby) for example. Vim can be compiled to support python/lua/ruby/perl plugins. Neovim has a rpc plugin architecture that allows plugins
 to be written in any language. A perl api client already exists, the only part missing is a neovim plugin that works in the same way as vim perl support.
 
