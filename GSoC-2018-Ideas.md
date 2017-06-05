@@ -102,73 +102,81 @@ ___
 any(lua, perl, python)
 
 **기술 : **
-Implement Vim's legacy perl API. See the [ruby layer](https://github.com/alexgenco/neovim-ruby) for example. Vim can be compiled to support python/lua/ruby/perl plugins. Neovim has a rpc plugin architecture that allows plugins
-to be written in any language. A perl api client already exists, the only part missing is a neovim plugin that works in the same way as vim perl support.
+Vim의 legacy perl API를 구현하십시오. 예를 들어 [ruby layer](https://github.com/alexgenco/neovim-ruby)를 참조하십시오.
+Vim은 python / lua / ruby ​​/ perl 플러그인을 지원하도록 컴파일 할 수 있습니다.
+Neovim은 어떤 언어로도 플러그인을 작성할 수있는 rpc 플러그인 기술을 가지고 있습니다.
+perl API 클라이언트가 이미 존재하지만, 빠진 유일한 부분은 vim perl 지원과 같은 방식으로 작동하는 neovim 플러그인입니다.
 
-**Difficulty:** Medium to Hard
+**어려움 : ** 
+Medium to Hard
 
-**Expected Result:** Vim perl plugins can be run in neovim.
+**예상 결과 : ** 
+Vim perl 플러그인은 neovim에서 실행될 수 있습니다.
 
-**Mentor:** Justin M Keyes ([@justinmk](http://github.com/justinmk))
+** 멘토 : ** Justin M Keyes ([@justinmk](http://github.com/justinmk))
 
 ___
-#### Haxe client
+#### Haxe 클라이언트
 
-**Desirable Skills:**
-Haxe or something object oriented Java/C#/Python/JS
+**바람직한 기술 : **
+Haxe 또는 객체 지향 Java / C # / Python / JS
 
-**Description:**
-An [api client](#https://neovim.io/doc/user/msgpack_rpc.html#rpc-api-client) written in haxe would enable more languages to have a maintained client. 
+**기술 : **
+haxe로 작성된 [api 클라이언트](#https://neovim.io/doc/user/msgpack_rpc.html#rpc-api-client)는 더 많은 언어가 유지 관리된 클라이언트를 가질 수있게합니다.
+ 
+**예상 결과 : **
+현재 [python-client](https://github.com/neovim/python-client)의 대부분의 테스트는 haxe python 클라이언트가 테스트 할 수 있습니다.
 
-**Expected Result:**
-Most tests from the current [python-client](https://github.com/neovim/python-client) are passable by the haxe python client.
-
-**Difficulty:**
+**어려움 : **
 medium
 
-**Mentor:** Justin M Keyes ([@justinmk](http://github.com/justinmk))
+** 멘토 : ** Justin M Keyes ([@justinmk](http://github.com/justinmk))
 ___
-#### LSP support
+#### LSP 지원
 
-**Desirable Skills:**
-Lua and some knowledge of Vim (or ability to grok documentation)
+**바람직한 기술 : **
+Lua와 Vim에 대한 지식 (또는 문서화 능력)
 
-**Description:**
+**기술 : **
 [initial discussion](https://github.com/neovim/neovim/issues/4982)
 continued [here](https://github.com/neovim/neovim/issues/5522)
 
-The idea is to provide support for the [Microsoft LSP](https://github.com/Microsoft/language-server-protocol). This is a two fold project.
+이 아이디어는 [Microsoft LSP](https://github.com/Microsoft/language-server-protocol)에 대한 지원을 제공하는 것입니다. 
+이것은 두 배의 프로젝트입니다.
 
-- The first is creating the ability to effectively send the correct messages at the correct time in the correct format to a language server.
-  - For example, the user would like to request a completion, and the message is created and sent.
-- The second is responding to messages within the neovim editor correctly. 
-  - For example, a message with completion results should populate the completion menu and display that to the user.
+- 첫 번째는 올바른 형식의 올바른 시간에 올바른 메시지를 효과적으로 언어 서버에 보낼 수 있는 기능을 만드는 것입니다.
+  - 예를 들어, 사용자가 완료를 요청하고 메시지가 작성되어 전송됩니다.
+- 두 번째는 neovim 편집기 내의 메시지에 올바르게 응답하고 있습니다.
+  - 예를 들어 완료 결과가 있는 메시지는 완료 메뉴를 채우고 이를 사용자에게 표시해야 합니다.
 
-**Expected Result:**
-A functional LSP client that could be shipped with neovim.
+**예상 결과 : **
+neovim과 함께 제공 될 수 있는 기능적 LSP Client.
 
-**Difficulty:**
+**어려움 : **
 Medium
 
-**Mentor:** Justin M Keyes ([@justinmk](http://github.com/justinmk))
+** 멘토 : ** Justin M Keyes ([@justinmk](http://github.com/justinmk))
 
-Questions can also be sent to TJ DeVries ([@tjdevries](http://github.com/tjdevries))
 
-## Tools & Infrastructure
+질문은 TJ DeVries ([@ tjdevries](http://github.com/tjdevries))로 보낼 수도 있습니다.
+
+## 도구 및 인프라
 
 ___
-#### Improve Continuous Integration
+#### 지속적인 통합 향상
 
-**Desirable Skills:**
-Familiarity with command line
+**바람직한 기술 : **
+command line에서의 익숙함
 
-**Description:**
-Automating builds and other tasks lowers the obstacles for contributors. Tasks include automatically pushing build artifacts to github releases, html document generation, rewriting some awk scripts to python, clang tidy builds. See [Neovim/bot-ci repo](https://github.com/neovim/bot-ci)
+**기술 : **
+빌드 및 기타 작업을 자동화하면 참여자의 장애를 줄일 수 있습니다.
+ 작업에는 자동으로 빌드 artifacts를 github releases, html 문서 생성, 일부 awk 스크립트를 파이썬으로 다시 작성, 깔끔한 빌드 등으로 push하는 작업이 포함됩니다.
+ [Neovim / bot-ci repo](https://github.com/neovim/bot-ci)를 참조하십시오.
 
-**Difficulty:**
+**어려움 : **
 Easy
 
-**Mentor:** Justin M Keyes ([@justinmk](http://github.com/justinmk))
+** 멘토 : ** Justin M Keyes ([@justinmk](http://github.com/justinmk))
 ___
 #### Plugin tools
 
