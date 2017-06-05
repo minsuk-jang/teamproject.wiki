@@ -77,7 +77,7 @@ API를 개선 할 수있는 다양한 방법이 있습니다.
 **어려움:** ...
 중간~어려움
 
-** 멘토:** Justin M Keyes ([@justinmk](http://github.com/justinmk))
+**멘토:** Justin M Keyes ([@justinmk](http://github.com/justinmk))
 
 ## 새로운 기능
 ___
@@ -94,7 +94,7 @@ ___
 **어려움:** 
 중간~어려움
 
-** 멘토:** Justin M Keyes ([@justinmk](http://github.com/justinmk))
+**멘토:** Justin M Keyes ([@justinmk](http://github.com/justinmk))
 ___
 #### if_perl 호환성 layer
 
@@ -113,7 +113,7 @@ perl API 클라이언트가 이미 존재하지만, 빠진 유일한 부분은 v
 **예상 결과:** 
 Vim perl 플러그인은 neovim에서 실행될 수 있습니다.
 
-** 멘토:** Justin M Keyes ([@justinmk](http://github.com/justinmk))
+**멘토:** Justin M Keyes ([@justinmk](http://github.com/justinmk))
 
 ___
 #### Haxe 클라이언트
@@ -130,7 +130,7 @@ haxe로 작성된 [api 클라이언트](#https://neovim.io/doc/user/msgpack_rpc.
 **어려움:**
 중간
 
-** 멘토:** Justin M Keyes ([@justinmk](http://github.com/justinmk))
+**멘토:** Justin M Keyes ([@justinmk](http://github.com/justinmk))
 ___
 #### LSP 지원
 
@@ -155,7 +155,7 @@ neovim과 함께 제공 될 수 있는 기능적 LSP Client.
 **어려움:**
 중간
 
-** 멘토:** Justin M Keyes ([@justinmk](http://github.com/justinmk))
+**멘토:** Justin M Keyes ([@justinmk](http://github.com/justinmk))
 
 
 질문은 TJ DeVries ([@ tjdevries](http://github.com/tjdevries))로 보낼 수도 있습니다.
@@ -192,7 +192,7 @@ neovim을 응용 프로그램에 포함하려는 사용자는 SDK를 사용하�
 **어려움:**
 쉽다.
 
-** 멘토:** Justin M Keyes ([@justinmk](http://github.com/justinmk))
+**멘토:** Justin M Keyes ([@justinmk](http://github.com/justinmk))
 
 
 ___
@@ -208,7 +208,7 @@ benchmarking 경험, 현대 웹 사이트 제작 능력.
 **어려움:**
 대체로 쉽다.
 
-** 멘토:** Justin M Keyes ([@justinmk](http://github.com/justinmk))
+**멘토:** Justin M Keyes ([@justinmk](http://github.com/justinmk))
 
 
 프로젝트 아이디어를 다음 형식으로 추가하십시오.
