@@ -57,10 +57,10 @@ Neovim 소스는 1987 년으로 거슬러 올라갑니다.
 ___
 #### 외부 UI API 개선
 
-**바람직한 기술 : **
+**바람직한 기술:**
 C 언어
 
-**기술 : **
+**기술:**
 Neovim은 [msgpack rpc api](https://neovim.io/doc/user/msgpack_rpc.html)를 통해 포함 될 수 있습니다.
  이미 많은 언어에서이 작업을 수행하고있는 [project](https://github.com/neovim/neovim/wiki/Related-projects)가 있습니다. 클라이언트는 API 다음에 업데이트 하는 사용자 인터페이스의 내부 표현을 보유합니다.
  고급 언어의 클라이언트는 현재 성능을 향상시키기 위해 최적화를 적용 할 수 있습니다.
@@ -71,73 +71,73 @@ API를 개선 할 수있는 다양한 방법이 있습니다.
   * frontend gui's 개발을 위한 SDK
   * Api가 미래의 [improvements](https://github.com/neovim/neovim/pull/5686)을 고려
 
-**예상 결과 : **
+**예상 결과:**
 외부 API로 구현 된 인터페이스는 더 빠르고 구현하기 쉽습니다.
 
-**어려움 : ** ...
-Medium to Hard
+**어려움:** ...
+중간~어려움
 
-** 멘토 : ** Justin M Keyes ([@justinmk](http://github.com/justinmk))
+** 멘토:** Justin M Keyes ([@justinmk](http://github.com/justinmk))
 
 ## 새로운 기능
 ___
 #### "멀티 프로세싱" 기능
 
-**바람직한 기술 : **
+**바람직한 기술:**
 동시성 유형 문제 및 네트워킹 경험
 
-**기술 : **
+**기술:**
 
 여러 nvim 장치간의 데이터 공유를 위한 p2p 기술.
 파이썬의 "멀티 프로세싱" 모듈과 비슷하게, 아이디어는 Nvim 계산 (VimL 및 / 또는 Lua)을 하위 Nvim 프로세스로 offload하는 것입니다.
 
-**어려움 : ** 
-Medium to Hard
+**어려움:** 
+중간~어려움
 
-** 멘토 : ** Justin M Keyes ([@justinmk](http://github.com/justinmk))
+** 멘토:** Justin M Keyes ([@justinmk](http://github.com/justinmk))
 ___
 #### if_perl 호환성 layer
 
-**바람직한 기술 : **
+**바람직한 기술:**
 any(lua, perl, python)
 
-**기술 : **
+**기술:**
 Vim의 legacy perl API를 구현하십시오. 예를 들어 [ruby layer](https://github.com/alexgenco/neovim-ruby)를 참조하십시오.
 Vim은 python / lua / ruby ​​/ perl 플러그인을 지원하도록 컴파일 할 수 있습니다.
 Neovim은 어떤 언어로도 플러그인을 작성할 수있는 rpc 플러그인 기술을 가지고 있습니다.
 perl API 클라이언트가 이미 존재하지만, 빠진 유일한 부분은 vim perl 지원과 같은 방식으로 작동하는 neovim 플러그인입니다.
 
-**어려움 : ** 
-Medium to Hard
+**어려움:** 
+중간~어려움
 
-**예상 결과 : ** 
+**예상 결과:** 
 Vim perl 플러그인은 neovim에서 실행될 수 있습니다.
 
-** 멘토 : ** Justin M Keyes ([@justinmk](http://github.com/justinmk))
+** 멘토:** Justin M Keyes ([@justinmk](http://github.com/justinmk))
 
 ___
 #### Haxe 클라이언트
 
-**바람직한 기술 : **
+**바람직한 기술:**
 Haxe 또는 객체 지향 Java / C # / Python / JS
 
-**기술 : **
+**기술:**
 haxe로 작성된 [api 클라이언트](#https://neovim.io/doc/user/msgpack_rpc.html#rpc-api-client)는 더 많은 언어가 유지 관리된 클라이언트를 가질 수있게합니다.
  
-**예상 결과 : **
+**예상 결과:**
 현재 [python-client](https://github.com/neovim/python-client)의 대부분의 테스트는 haxe python 클라이언트가 테스트 할 수 있습니다.
 
-**어려움 : **
-medium
+**어려움:**
+중간
 
-** 멘토 : ** Justin M Keyes ([@justinmk](http://github.com/justinmk))
+** 멘토:** Justin M Keyes ([@justinmk](http://github.com/justinmk))
 ___
 #### LSP 지원
 
-**바람직한 기술 : **
+**바람직한 기술:**
 Lua와 Vim에 대한 지식 (또는 문서화 능력)
 
-**기술 : **
+**기술:**
 [initial discussion](https://github.com/neovim/neovim/issues/4982)
 continued [here](https://github.com/neovim/neovim/issues/5522)
 
@@ -149,13 +149,13 @@ continued [here](https://github.com/neovim/neovim/issues/5522)
 - 두 번째는 neovim 편집기 내의 메시지에 올바르게 응답하고 있습니다.
   - 예를 들어 완료 결과가 있는 메시지는 완료 메뉴를 채우고 이를 사용자에게 표시해야 합니다.
 
-**예상 결과 : **
+**예상 결과:**
 neovim과 함께 제공 될 수 있는 기능적 LSP Client.
 
-**어려움 : **
-Medium
+**어려움:**
+중간
 
-** 멘토 : ** Justin M Keyes ([@justinmk](http://github.com/justinmk))
+** 멘토:** Justin M Keyes ([@justinmk](http://github.com/justinmk))
 
 
 질문은 TJ DeVries ([@ tjdevries](http://github.com/tjdevries))로 보낼 수도 있습니다.
@@ -165,68 +165,66 @@ Medium
 ___
 #### 지속적인 통합 향상
 
-**바람직한 기술 : **
+**바람직한 기술:**
 command line에서의 익숙함
 
-**기술 : **
+**기술:**
 빌드 및 기타 작업을 자동화하면 참여자의 장애를 줄일 수 있습니다.
  작업에는 자동으로 빌드 artifacts를 github releases, html 문서 생성, 일부 awk 스크립트를 파이썬으로 다시 작성, 깔끔한 빌드 등으로 push하는 작업이 포함됩니다.
  [Neovim / bot-ci repo](https://github.com/neovim/bot-ci)를 참조하십시오.
 
-**어려움 : **
-Easy
+**어려움:**
+쉽다.
 
-** 멘토 : ** Justin M Keyes ([@justinmk](http://github.com/justinmk))
+**멘토:** Justin M Keyes ([@justinmk](http://github.com/justinmk))
 ___
-#### Plugin tools
+#### 플러그인 도구
 
-**Desirable Skills:**
-A good prototyping language.
+**바람직한 기술:**
+좋은 prototyping 언어.
 
-**Description:**
-Neovim plugin tools can be developed for multiple user types. For regular users the
-`:CheckHealth` command could be improved to detect clashes or missing requirements
-of plugins.
-Users looking to embed neovim into application could make use of an sdk to 
-build an Intellij like Plugin Manager.
+**기술:**
+Neovim 플러그인 도구는 여러 사용자 유형에 맞게 개발할 수 있습니다.
+일반 사용자의 경우 `: CheckHealth` 명령을 개선하여 플러그인의 충돌 또는 누락된 요구 사항을 감지 할 수 있습니다.
 
-**Difficulty:**
-easy to Hard
+neovim을 응용 프로그램에 포함하려는 사용자는 SDK를 사용하여 Plugin Manager와 같은 Intellij를 작성할 수 있습니다.
 
-**Mentor:** Justin M Keyes ([@justinmk](http://github.com/justinmk))
+**어려움:**
+쉽다.
+
+** 멘토:** Justin M Keyes ([@justinmk](http://github.com/justinmk))
+
 
 ___
 #### Benchmarking
 
-**Desirable Skills:**
-Experience with benchmarking, ability to create modern websites.
+**바람직한 기술:**
+benchmarking 경험, 현대 웹 사이트 제작 능력.
 
-**Description:**
-With an ever changing code base it can be easy to miss regressions
-in performance. A tool for easily creating benchmarks
-for time, memory usage, utilization of each CPU core or compilation times can be
-interesting metrics to have.
+**기술:**
+끊임없이 변화하는 코드 기반을 통해 성능 저하를 쉽게 피할 수 있습니다.
+시간, 메모리 사용량, 각 CPU 코어 사용률 또는 컴파일 시간에 대한 벤치마크를 쉽게 생성 할 수있는 도구는 흥미로운 통계일 수 있습니다.
 
-**Difficulty:**
-easy to medium
+**어려움:**
+대체로 쉽다.
 
-**Mentor:** Justin M Keyes ([@justinmk](http://github.com/justinmk))
+** 멘토:** Justin M Keyes ([@justinmk](http://github.com/justinmk))
 
 
-Please add your project ideas in the following format.
+프로젝트 아이디어를 다음 형식으로 추가하십시오.
 
-# Project spec
+# 프로젝트 사양
 
-## Sub-project
+## 하위 프로젝트
 ___
-#### Title
+#### 제목
 
-**Desirable Skills:**
+**바람직한 기술:**
 
-**Description:**
+**기술:**
 
-**Expected Result:**
+**예상 결과:**
 
-**Difficulty:** 
+**어려움:** 
 
-**Mentor:** Mentor name ([@MentorName](http://github.com/MentorName))
+**멘토:** 멘토 이름 ([@MentorName](http://github.com/MentorName))
