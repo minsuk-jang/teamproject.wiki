@@ -30,7 +30,7 @@ Vim이 지원하는 많은 작업 (실행 취소 / 다시 실행, 텍스트 운�
 
 
 장점 : 
--[file into memory](http://lists.suckless.org/dev/1409/23497.html)에 mmap() 할 수 있습니다. 
+- [file into memory](http://lists.suckless.org/dev/1409/23497.html)에 mmap() 할 수 있습니다. 
  이것은 대용량 파일 편집을 완벽하게 지원하는 가장 좋은 방법입니다. 특히 페이징 요구를 하는 OS (특히 Neovim이 지원하는 모든 플랫폼이 이에 해당합니다)에서 특히 그렇습니다.
 
 단점 :
