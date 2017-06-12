@@ -4,6 +4,8 @@
 ![2](https://cloud.githubusercontent.com/assets/26684848/26053089/7427b9ea-39a2-11e7-89be-2d359e6df449.png)
 `Sudo apt-get install Libtool libtool-bin autoconf automake cmake g++ pkg-config unzip`
 
+![sudo](https://user-images.githubusercontent.com/26684848/27021547-2ca23062-4f84-11e7-88b4-aca26cac43ed.png)
+
 ![3](https://cloud.githubusercontent.com/assets/26684848/26053001/3020b0d0-39a2-11e7-9d35-4b3e33f200e6.png)
                     `sudo apt install git`
 
