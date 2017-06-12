@@ -9,6 +9,14 @@
 
 ![ppa](https://user-images.githubusercontent.com/26684848/27021168-821c4ac6-4f81-11e7-810a-c408fbb52fb6.png)
 
+1)`sudo add-apt-repository ppa:minsuk/test1`
+
+2)`Enter` 입력
+
 ![ppa 1](https://user-images.githubusercontent.com/26684848/27021196-b8c4bbd0-4f81-11e7-9b2a-f84a18dc8508.png)
 
+`sudo apt-get update`
+
 ![ppa 2](https://user-images.githubusercontent.com/26684848/27021198-b9967fc6-4f81-11e7-8afa-28498188f79e.png)
+
+`sudo apt-get install neovim`
