@@ -2,6 +2,9 @@
 
 ![1](https://cloud.githubusercontent.com/assets/26684848/26053194/db7e90d2-39a2-11e7-8a2e-c06b99977888.png)
 
+![default](https://user-images.githubusercontent.com/26684848/27021492-ba958c58-4f83-11e7-95ae-0f153aff3937.png)
+
+
 ![2](https://cloud.githubusercontent.com/assets/26684848/26053195/de66c4fe-39a2-11e7-90de-716fd8d7b799.png)
 `Sudo apt-get install Libtool libtool-bin autoconf automake cmake g++ pkg-config unzip`
 
