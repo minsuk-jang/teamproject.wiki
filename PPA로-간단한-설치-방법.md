@@ -24,3 +24,5 @@
 ![ppa 2](https://user-images.githubusercontent.com/26684848/27021198-b9967fc6-4f81-11e7-8afa-28498188f79e.png)
 
 `sudo apt-get install neovim`
+
+`Nvim` 으로 Neovim 실행
